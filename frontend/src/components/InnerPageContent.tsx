@@ -1,14 +1,13 @@
-
-
-
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, Clock3, Filter, Mail, MapPin, Phone, Search, UserRound } from "lucide-react";
 import { siteContent } from "@/data/siteContent";
+import axiosInstance from "@/utils/axiosInstance";
+import { Fileurl } from "@/utils/constants";
 
 const ease = [.22, 1, .36, 1] as const;
 function Reveal({ children, className = "", delay = 0 }: { children: React.ReactNode; className?: string; delay?: number }) {
@@ -61,7 +60,6 @@ export function AboutContent() {
 }
 
 const team = [
-  // { name: "Pranav Gupta", title: "Advocate & Founder", imageSrc: "/images/pranav.jpeg", focus: "50% 0%", education: "Symbiosis International University, BBA LLB", specialization: "International Law and Legal Studies", bio: "With over 10 years of experience, Pranav Gupta has established himself as a trusted advisor in complex legal matters. His expertise spans insolvency, real estate litigation, and commercial disputes, with a particular focus on cases before NCLT, NCLAT, and the Supreme Court." },
   {
     name: "Pranav Gupta",
     title: "Advocate & Founder",
@@ -199,19 +197,263 @@ export function ServicesContent() {
 
 function Callout({ title, copy }: { title: string; copy: string }) { return <section className="bg-brand-primary-dark py-16 text-white sm:py-20"><div className="mx-auto flex max-w-6xl flex-col justify-between gap-7 px-6 sm:flex-row sm:items-end sm:px-10"><div><h2 className="font-serif text-3xl sm:text-4xl">{title}</h2><p className="mt-3 text-sm text-white/60">{copy}</p></div><Link href="/contact" className="inline-flex items-center gap-3 bg-brand-accent px-5 py-4 text-[10px] font-bold uppercase tracking-[.16em] text-brand-primary-dark">Get Started <ArrowUpRight className="h-4 w-4" /></Link></div></section>; }
 
-const articles = [
-  { title: "Recent Amendments to the Insolvency and Bankruptcy Code: What Businesses Need to Know", excerpt: "An in-depth analysis of the latest amendments to the IBC and their implications for corporate debtors, creditors, and resolution professionals.", category: "Insolvency", date: "2025-01-15", author: "Adv. Pranav Gupta", read: "8 min read", image: "/images/res-1.jpg" },
-  { title: "RERA Compliance: A Complete Guide for Real Estate Developers", excerpt: "Essential requirements under RERA for real estate developers, including registration processes, disclosure obligations, and penalty structures.", category: "Real Estate", date: "2025-01-10", author: "Unnati Chauhan", read: "6 min read", image: "/images/res-2.jpg" },
-  { title: "Supreme Court Ruling on Commercial Arbitration: Key Takeaways", excerpt: "Analysis of recent Supreme Court judgments on commercial arbitration and their impact on dispute resolution practices.", category: "Commercial Law", date: "2025-01-05", author: "Adv. Pranav Gupta", read: "10 min read", image: "/images/res-3.jpg" },
-  { title: "Corporate Insolvency Resolution Process: A Step-by-Step Guide", excerpt: "Comprehensive overview of the CIRP under the Insolvency and Bankruptcy Code, from initiation to resolution.", category: "Insolvency", date: "2024-12-28", author: "Sanchita Jain", read: "12 min read", image: "/images/res-4.jpg" },
-  { title: "Emerging Trends in Real Estate Litigation", excerpt: "Current trends and challenges in real estate litigation, including digital documentation and virtual hearings.", category: "Real Estate", date: "2024-12-20", author: "Unnati Chauhan", read: "7 min read", image: "/images/res-5.jpg" },
-  { title: "Legal Technology: Transforming Law Practice in India", excerpt: "How technology is reshaping legal practice in India, from e-filing to AI-assisted legal research.", category: "Legal Updates", date: "2024-12-15", author: "Adv. Pranav Gupta", read: "9 min read", image: "/images/res-6.jpg" },
-];
+/* ----------------------------- Resources (API driven) ----------------------------- */
+
+interface Article {
+  id: number;
+  title: string;
+  slug: string;
+  excerpt?: string | null;
+  content?: string;
+  status?: string;
+  featuredImage?: string | null;
+  publishedAt?: string | null;
+  createdAt?: string;
+  category?: { name: string; slug: string } | null;
+  author?: { name?: string; firstName?: string; lastName?: string } | null;
+}
+
+const getImageUrl = (image?: string | null) => {
+  if (!image) return "";
+  if (image.startsWith("http://") || image.startsWith("https://")) return image;
+  const baseUrl = (Fileurl || "").replace(/\/+$/, "");
+  const path = image.replace(/^\/+/, "");
+  return baseUrl ? `${baseUrl}/${path}` : `/${path}`;
+};
+
+const formatDate = (date?: string | null) => {
+  if (!date) return "";
+  const d = new Date(date.replace(" ", "T"));
+  return Number.isNaN(d.getTime())
+    ? ""
+    : d.toLocaleDateString("en-IN", { year: "numeric", month: "long", day: "numeric" });
+};
+
+const getAuthor = (a: Article) =>
+  a.author?.name ||
+  [a.author?.firstName, a.author?.lastName].filter(Boolean).join(" ") ||
+  "PG Law Office";
+
+const getReadTime = (html?: string) => {
+  if (!html) return "";
+  const words = html.replace(/<[^>]*>/g, " ").split(/\s+/).filter(Boolean).length;
+  return `${Math.max(1, Math.round(words / 200))} min read`;
+};
+
 export function ResourcesContent() {
-  const [query, setQuery] = useState(""); const [category, setCategory] = useState("All"); const [subscribed, setSubscribed] = useState(false);
-  const categories = ["All", "Insolvency", "Real Estate", "Commercial Law", "Legal Updates"];
-  const filtered = useMemo(() => articles.filter(a => (category === "All" || a.category === category) && `${a.title} ${a.excerpt}`.toLowerCase().includes(query.toLowerCase())), [query, category]);
-  return <><section className="bg-white py-14 sm:py-20"><div className="mx-auto max-w-6xl px-6 sm:px-10"><SectionHeading eyebrow="Legal resources" title="Insights, articles, and updates from our legal experts" /><div className="grid gap-3 sm:grid-cols-[1fr_auto]"><label className="flex items-center gap-3 border border-brand-accent-soft bg-surface-paper px-4"><Search className="h-4 w-4 text-neutral-400" /><input value={query} onChange={e => setQuery(e.target.value)} placeholder="Search articles, insights, and legal updates..." className="min-w-0 flex-1 bg-transparent py-4 text-sm outline-none" /></label><label className="flex items-center gap-3 border border-brand-accent-soft bg-surface-paper px-4"><Filter className="h-4 w-4 text-neutral-400" /><select value={category} onChange={e => setCategory(e.target.value)} className="bg-transparent py-4 text-sm outline-none">{categories.map(c => <option key={c}>{c}</option>)}</select></label></div><div className="mt-5 flex flex-wrap gap-2">{categories.map(c => <button key={c} onClick={() => setCategory(c)} className={`rounded-full px-4 py-2 text-[10px] font-semibold uppercase tracking-[.13em] ${category === c ? "bg-brand-primary text-white" : "bg-surface-paper text-neutral-600 hover:bg-brand-accent-soft"}`}>{c}</button>)}</div></div></section><section className="bg-surface-paper py-12 sm:py-20"><div className="mx-auto grid max-w-[1440px] gap-6 px-6 sm:grid-cols-2 sm:px-10 lg:grid-cols-3 lg:px-16">{filtered.map((a, i) => <Reveal key={a.title} delay={i * .04} className="premium-card group overflow-hidden rounded-2xl border border-brand-accent-soft/70 bg-white"><div className="relative aspect-[1.55] overflow-hidden"><Image src={a.image} alt={a.title} fill sizes="(max-width:768px) 100vw, 33vw" className="object-cover transition-transform duration-700 group-hover:scale-105" /><span className="absolute left-4 top-4 bg-brand-accent px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.14em] text-brand-primary-dark">{a.category}</span></div><div className="p-6"><p className="text-[9px] uppercase tracking-[.12em] text-neutral-400">{new Date(`${a.date}T12:00:00`).toLocaleDateString("en-IN", { year: "numeric", month: "long", day: "numeric" })} · {a.read}</p><h2 className="mt-4 font-serif text-xl leading-snug text-brand-primary">{a.title}</h2><p className="mt-3 text-sm leading-6 text-neutral-600">{a.excerpt}</p><div className="mt-6 flex items-center justify-between border-t border-brand-accent-soft pt-4 text-[10px] text-neutral-500"><span className="flex items-center gap-2"><UserRound className="h-3.5 w-3.5" />{a.author}</span><ArrowRight className="h-4 w-4 text-brand-accent" /></div></div></Reveal>)}</div>{!filtered.length && <p className="px-6 py-12 text-center text-sm text-neutral-500">No articles found. Try adjusting your search terms or category filter.</p>}</section><section className="bg-brand-primary py-16 text-white"><div className="mx-auto flex max-w-6xl flex-col gap-7 px-6 sm:flex-row sm:items-end sm:justify-between sm:px-10"><div><p className="text-[10px] font-bold uppercase tracking-[.2em] text-brand-accent">Stay Updated</p><h2 className="mt-3 max-w-xl font-serif text-3xl">Sign up to receive our newsletter and updates</h2></div><form onSubmit={e => { e.preventDefault(); setSubscribed(true) }} className="flex w-full max-w-md gap-2"><input type="email" required aria-label="Email address" placeholder="Email address" className="min-w-0 flex-1 border border-white/20 bg-white/10 px-4 py-3 text-sm outline-none placeholder:text-white/45" /><button className="bg-brand-accent px-4 text-[10px] font-bold uppercase tracking-[.13em] text-brand-primary-dark">{subscribed ? "Subscribed" : "Subscribe"}</button></form></div></section></>;
+  const [query, setQuery] = useState("");
+  const [category, setCategory] = useState("All");
+  const [subscribed, setSubscribed] = useState(false);
+  const [articles, setArticles] = useState<Article[]>([]);
+  const [loading, setLoading] = useState(true);
+
+  const instance = axiosInstance();
+
+  useEffect(() => {
+    let isMounted = true;
+
+    const fetchArticles = async () => {
+      try {
+        setLoading(true);
+        const res = await instance.get("/posts?page=1&limit=50");
+        const list: Article[] = (res.data?.data || []).filter(
+          (a: Article) => String(a.status).toLowerCase() === "published"
+        );
+        if (isMounted) setArticles(list);
+      } catch (err) {
+        console.error("Error fetching articles:", err);
+        if (isMounted) setArticles([]);
+      } finally {
+        if (isMounted) setLoading(false);
+      }
+    };
+
+    fetchArticles();
+    return () => {
+      isMounted = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Categories are now built dynamically from API data
+  const categories = useMemo(
+    () => [
+      "All",
+      ...Array.from(
+        new Set(articles.map((a) => a.category?.name).filter(Boolean) as string[])
+      ),
+    ],
+    [articles]
+  );
+
+  const filtered = useMemo(
+    () =>
+      articles.filter(
+        (a) =>
+          (category === "All" || a.category?.name === category) &&
+          `${a.title} ${a.excerpt ?? ""}`.toLowerCase().includes(query.toLowerCase())
+      ),
+    [articles, query, category]
+  );
+
+  return (
+    <>
+      <section className="bg-white py-14 sm:py-20">
+        <div className="mx-auto max-w-6xl px-6 sm:px-10">
+          <SectionHeading eyebrow="Legal resources" title="Insights, articles, and updates from our legal experts" />
+
+          <div className="grid gap-3 sm:grid-cols-[1fr_auto]">
+            <label className="flex items-center gap-3 border border-brand-accent-soft bg-surface-paper px-4">
+              <Search className="h-4 w-4 text-neutral-400" />
+              <input
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Search articles, insights, and legal updates..."
+                className="min-w-0 flex-1 bg-transparent py-4 text-sm outline-none"
+              />
+            </label>
+
+            <label className="flex items-center gap-3 border border-brand-accent-soft bg-surface-paper px-4">
+              <Filter className="h-4 w-4 text-neutral-400" />
+              <select
+                value={category}
+                onChange={(e) => setCategory(e.target.value)}
+                className="bg-transparent py-4 text-sm outline-none"
+              >
+                {categories.map((c) => (
+                  <option key={c}>{c}</option>
+                ))}
+              </select>
+            </label>
+          </div>
+
+          <div className="mt-5 flex flex-wrap gap-2">
+            {categories.map((c) => (
+              <button
+                key={c}
+                onClick={() => setCategory(c)}
+                className={`rounded-full px-4 py-2 text-[10px] font-semibold uppercase tracking-[.13em] ${
+                  category === c
+                    ? "bg-brand-primary text-white"
+                    : "bg-surface-paper text-neutral-600 hover:bg-brand-accent-soft"
+                }`}
+              >
+                {c}
+              </button>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-surface-paper py-12 sm:py-20">
+        <div className="mx-auto grid max-w-[1440px] gap-6 px-6 sm:grid-cols-2 sm:px-10 lg:grid-cols-3 lg:px-16">
+          {/* Loading skeleton */}
+          {loading &&
+            [1, 2, 3].map((n) => (
+              <div
+                key={n}
+                className="overflow-hidden rounded-2xl border border-brand-accent-soft/70 bg-white"
+              >
+                <div className="aspect-[1.55] animate-pulse bg-neutral-200" />
+                <div className="space-y-3 p-6">
+                  <div className="h-3 w-24 animate-pulse rounded bg-neutral-200" />
+                  <div className="h-6 w-4/5 animate-pulse rounded bg-neutral-200" />
+                  <div className="h-4 w-full animate-pulse rounded bg-neutral-200" />
+                </div>
+              </div>
+            ))}
+
+          {/* Articles */}
+          {!loading &&
+            filtered.map((a, i) => {
+              const img = getImageUrl(a.featuredImage);
+              const readTime = getReadTime(a.content);
+
+              return (
+                <Reveal
+                  key={a.id}
+                  delay={i * 0.04}
+                  className="premium-card group overflow-hidden rounded-2xl border border-brand-accent-soft/70 bg-white"
+                >
+                  <Link href={`/blog/${a.slug}`} className="block">
+                    <div className="relative aspect-[1.55] overflow-hidden bg-brand-primary">
+                      {img && (
+                        <Image
+                          src={img}
+                          alt={a.title}
+                          fill
+                          unoptimized
+                          sizes="(max-width:768px) 100vw, 33vw"
+                          className="object-cover transition-transform duration-700 group-hover:scale-105"
+                        />
+                      )}
+                      {a.category?.name && (
+                        <span className="absolute left-4 top-4 bg-brand-accent px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.14em] text-brand-primary-dark">
+                          {a.category.name}
+                        </span>
+                      )}
+                    </div>
+
+                    <div className="p-6">
+                      <p className="text-[9px] uppercase tracking-[.12em] text-neutral-400">
+                        {formatDate(a.publishedAt || a.createdAt)}
+                        {readTime && ` · ${readTime}`}
+                      </p>
+                      <h2 className="mt-4 font-serif text-xl leading-snug text-brand-primary">
+                        {a.title}
+                      </h2>
+                      <p className="mt-3 line-clamp-3 text-sm leading-6 text-neutral-600">
+                        {a.excerpt}
+                      </p>
+                      <div className="mt-6 flex items-center justify-between border-t border-brand-accent-soft pt-4 text-[10px] text-neutral-500">
+                        <span className="flex items-center gap-2">
+                          <UserRound className="h-3.5 w-3.5" />
+                          {getAuthor(a)}
+                        </span>
+                        <ArrowRight className="h-4 w-4 text-brand-accent" />
+                      </div>
+                    </div>
+                  </Link>
+                </Reveal>
+              );
+            })}
+        </div>
+
+        {!loading && !filtered.length && (
+          <p className="px-6 py-12 text-center text-sm text-neutral-500">
+            No articles found. Try adjusting your search terms or category filter.
+          </p>
+        )}
+      </section>
+
+      <section className="bg-brand-primary py-16 text-white">
+        <div className="mx-auto flex max-w-6xl flex-col gap-7 px-6 sm:flex-row sm:items-end sm:justify-between sm:px-10">
+          <div>
+            <p className="text-[10px] font-bold uppercase tracking-[.2em] text-brand-accent">Stay Updated</p>
+            <h2 className="mt-3 max-w-xl font-serif text-3xl">Sign up to receive our newsletter and updates</h2>
+          </div>
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              setSubscribed(true);
+            }}
+            className="flex w-full max-w-md gap-2"
+          >
+            <input
+              type="email"
+              required
+              aria-label="Email address"
+              placeholder="Email address"
+              className="min-w-0 flex-1 border border-white/20 bg-white/10 px-4 py-3 text-sm outline-none placeholder:text-white/45"
+            />
+            <button className="bg-brand-accent px-4 text-[10px] font-bold uppercase tracking-[.13em] text-brand-primary-dark">
+              {subscribed ? "Subscribed" : "Subscribe"}
+            </button>
+          </form>
+        </div>
+      </section>
+    </>
+  );
 }
 
 const offices = [

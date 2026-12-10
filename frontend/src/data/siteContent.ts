@@ -154,19 +154,6 @@ export const siteContent = {
   insights: {
     eyebrow: "Insights & Publications",
     heading: "Legal Resources",
-    items: [
-      {
-        id: "insight-1",
-        meta: "January 15, 2025",
-        title: "Recent Amendments to the Insolvency and Bankruptcy Code: What Businesses Need to Know",
-        description: "An in-depth analysis of the latest amendments to the IBC and their implications for corporate debtors, creditors, and resolution professionals.",
-      },
-      { id: "insight-2", meta: "January 10, 2025", title: "RERA Compliance: A Complete Guide for Real Estate Developers", description: "Essential requirements under RERA for real estate developers, including registration processes, disclosure obligations, and penalty structures." },
-      { id: "insight-3", meta: "January 5, 2025", title: "Supreme Court Ruling on Commercial Arbitration: Key Takeaways", description: "Analysis of recent Supreme Court judgments on commercial arbitration and their impact on dispute resolution practices." },
-      { id: "insight-4", meta: "December 28, 2024", title: "Corporate Insolvency Resolution Process: A Step-by-Step Guide", description: "Comprehensive overview of the CIRP under the Insolvency and Bankruptcy Code, from initiation to resolution." },
-      { id: "insight-5", meta: "December 20, 2024", title: "Emerging Trends in Real Estate Litigation", description: "Current trends and challenges in real estate litigation, including digital documentation and virtual hearings." },
-      { id: "insight-6", meta: "December 15, 2024", title: "Legal Technology: Transforming Law Practice in India", description: "How technology is reshaping legal practice in India, from e-filing to AI-assisted legal research." },
-    ] as ContentCard[],
   },
 
   contact: {

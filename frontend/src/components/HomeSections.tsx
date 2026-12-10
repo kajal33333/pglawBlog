@@ -1,7 +1,4 @@
 
-
-
-
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -889,7 +886,7 @@ useEffect(() => {
                   >
                     {/* Article Image */}
                     <Link
-                      href={`/resources/${article.slug}`}
+                      href={`/blog/${article.slug}`}
                       className="block"
                       aria-label={`Read ${article.title}`}
                     >

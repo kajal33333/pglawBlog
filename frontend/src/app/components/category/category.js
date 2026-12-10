@@ -195,42 +195,42 @@ const Category = () => {
     ) {
       return;
     }
-
+  
     setIsDeleting(true);
-
+  
     try {
+      // Delete category API
       const response = await instance.delete(
-        `/categories?id=${deleteId}`
+        `/categories/${deleteId}`
       );
-
+  
       if (response?.data?.success) {
         toast.success(
-          response.data.message ||
-            "Category deleted successfully!"
+          response.data.message || "Category deleted successfully!"
         );
-
+  
         setCategories((previousCategories) =>
           previousCategories.filter(
-            (category) => category.id !== deleteId
+            (category) => String(category.id) !== String(deleteId)
           )
         );
-
+  
         setDeleteId(null);
         setIsModalOpen(false);
       } else {
         toast.error(
-          response?.data?.message ||
-            "Failed to delete category."
+          response?.data?.message || "Failed to delete category."
         );
       }
     } catch (error) {
-      console.error(
-        "Delete category error:",
-        error.response?.data || error.message
-      );
-
+      console.error("Delete category error:", {
+        status: error?.response?.status,
+        response: error?.response?.data,
+        message: error?.message,
+      });
+  
       toast.error(
-        error.response?.data?.message ||
+        error?.response?.data?.message ||
           "Failed to delete category."
       );
     } finally {

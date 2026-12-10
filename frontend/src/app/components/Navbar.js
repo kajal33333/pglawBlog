@@ -64,13 +64,13 @@ const Navbar = ({ toggleSidebar }) => {
 
             {/* Logo */}
             <Image
-              src="/denva.png"
-              alt="Denva Logo"
-              width={170}
-              height={170}
-              className="h-7 w-auto sm:h-9 me-2 object-contain"
-              priority
-            />
+  src="/images/pg-logo.png"
+  alt="PG Logo"
+  width={170}
+  height={170}
+  className="h-9 w-auto sm:h-9 me-2 object-contain scale-125 translate-x-15"
+  priority
+/>
           </div>
 
           {/* User Dropdown */}
@@ -85,7 +85,7 @@ const Navbar = ({ toggleSidebar }) => {
               className="flex items-center justify-center rounded-full focus:outline-none focus:ring-2 focus:ring-white"
             >
               <Image
-                src="/assets/images/avatar.png"
+                src="/images/avatar.png"
                 alt="User Avatar"
                 width={36}
                 height={36}

@@ -1,6 +1,4 @@
 
-
-
 "use client";
 
 import React, { useEffect, useState } from "react";
@@ -40,23 +38,11 @@ const Add_author = ({ type: propType = "Add" }) => {
 
   const [profileImage, setProfileImage] = useState(null);
   const [profilePreview, setProfilePreview] = useState(null);
-
   const [errors, setErrors] = useState({});
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   /*
-   * Generate slug from author name
-   */
-  const generateSlug = (value) => {
-    return value
-      .toLowerCase()
-      .trim()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "");
-  };
-
-  /*
-   * Input change
+   * General input change
    */
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -76,7 +62,7 @@ const Add_author = ({ type: propType = "Add" }) => {
 
   /*
    * Author name change
-   * Automatically creates slug
+   * Name and slug are independent.
    */
   const handleNameChange = (e) => {
     const value = e.target.value;
@@ -84,13 +70,37 @@ const Add_author = ({ type: propType = "Add" }) => {
     setFormData((prev) => ({
       ...prev,
       name: value,
-      slug: generateSlug(value),
     }));
 
     if (errors.name) {
       setErrors((prev) => ({
         ...prev,
         name: "",
+      }));
+    }
+  };
+
+  /*
+   * Slug change
+   * Manually entered slug.
+   */
+  const handleSlugChange = (e) => {
+    const value = e.target.value;
+
+    setFormData((prev) => ({
+      ...prev,
+      slug: value
+        .toLowerCase()
+        .trim()
+        .replace(/\s+/g, "-")
+        .replace(/[^a-z0-9-]/g, "")
+        .replace(/-+/g, "-"),
+    }));
+
+    if (errors.slug) {
+      setErrors((prev) => ({
+        ...prev,
+        slug: "",
       }));
     }
   };
@@ -126,23 +136,14 @@ const Add_author = ({ type: propType = "Add" }) => {
         profileImage: "Please select a valid image file",
       }));
 
-      setProfileImage(null);
-      setProfilePreview(null);
-
       return;
     }
 
-    /*
-     * 5 MB limit
-     */
     if (file.size > 5 * 1024 * 1024) {
       setErrors((prev) => ({
         ...prev,
         profileImage: "Image size should not exceed 5MB",
       }));
-
-      setProfileImage(null);
-      setProfilePreview(null);
 
       return;
     }
@@ -188,38 +189,36 @@ const Add_author = ({ type: propType = "Add" }) => {
     return newErrors;
   };
 
-
-
-
-
+  /*
+   * Fetch author details for Edit / View
+   */
   useEffect(() => {
     if (!id || (type !== "Edit" && type !== "View")) {
       return;
     }
-  
+
     const fetchAuthorDetails = async () => {
       try {
         const response = await instance.get("/authors?getAll=true");
-  
+
         if (!response?.data?.success) {
           toast.error("Failed to fetch author details");
           return;
         }
-  
+
         const result = response.data.data;
-  
-        // API object ya array, dono cases handle karega
+
         const author = Array.isArray(result)
           ? result.find((item) => String(item.id) === String(id))
           : String(result?.id) === String(id)
           ? result
           : null;
-  
+
         if (!author) {
           toast.error("Author not found");
           return;
         }
-  
+
         setFormData({
           name: author.name || "",
           slug: author.slug || "",
@@ -232,81 +231,82 @@ const Add_author = ({ type: propType = "Add" }) => {
           linkedin: author.linkedin || "",
           status: author.status || "Active",
         });
-  
-        // Existing profile image ko preview mein show karega
+
         setProfilePreview(author.profile_image || null);
       } catch (error) {
         console.error(
           "Fetch author error:",
           error.response?.data || error.message
         );
-  
+
         toast.error(
           error.response?.data?.message ||
             "Unable to load author details"
         );
       }
     };
-  
+
     fetchAuthorDetails();
-  
+
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id, type]);
+
   /*
    * Submit
    */
   const handleSubmit = async (e) => {
     e.preventDefault();
-  
+
     const validationErrors = validate();
-  
+
     if (Object.keys(validationErrors).length > 0) {
       setErrors(validationErrors);
       toast.warning("Please fill all required fields");
       return;
     }
-  
+
     setErrors({});
     setIsSubmitting(true);
-  
+
     try {
       const data = new FormData();
-  
+
       data.append("name", formData.name);
       data.append("slug", formData.slug);
       data.append("designation", formData.designation);
       data.append("bio", formData.bio);
       data.append("email", formData.email);
+      data.append("user_url", formData.user_url);
       data.append("instagram", formData.instagram);
       data.append("facebook", formData.facebook);
       data.append("linkedin", formData.linkedin);
       data.append("status", formData.status);
-  
+
       if (profileImage) {
         data.append("profile_image", profileImage);
       }
-  
+
       let response;
-  
+
       if (type === "Edit" && id) {
         response = await instance.put(`/authors?id=${id}`, data);
       } else {
         response = await instance.post("/authors", data);
       }
-  
+
       toast.success(
         type === "Edit"
           ? "Author updated successfully"
           : "Author created successfully"
       );
-  
+
       router.push("/admin/authors");
     } catch (error) {
       console.error(
         "Submission error:",
         error.response?.data || error.message
       );
-  
+
       toast.error(
         error.response?.data?.message || "Something went wrong"
       );
@@ -316,27 +316,22 @@ const Add_author = ({ type: propType = "Add" }) => {
   };
 
   /*
-   * Cleanup preview URL
+   * Cleanup only blob preview URLs
    */
   useEffect(() => {
     return () => {
-      if (profilePreview) {
+      if (profilePreview?.startsWith("blob:")) {
         URL.revokeObjectURL(profilePreview);
       }
     };
   }, [profilePreview]);
 
-  /*
-   * IMPORTANT:
-   * This component follows your existing Add_Travel layout.
-   */
   return (
     <div className="p-4 sm:ml-52">
       <div className="p-4 border-2 shadow-xl rounded-lg mt-14 bg-white">
 
         {/* HEADER */}
         <div className="flex justify-between items-center border-b pb-3 mb-6">
-
           <div>
             <h2 className="text-xl text-[#12344d] font-bold">
               {type === "Edit"
@@ -361,17 +356,13 @@ const Add_author = ({ type: propType = "Add" }) => {
 
         {/* FORM */}
         <form onSubmit={handleSubmit} className="mt-8">
-
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
 
-            {/* =========================================
-                LEFT SIDE
-            ========================================= */}
+            {/* LEFT SIDE */}
             <div className="lg:col-span-2 space-y-6">
 
               {/* BASIC INFORMATION */}
               <div className="border rounded-lg bg-white">
-
                 <div className="px-5 py-4 border-b bg-gray-50">
                   <h3 className="text-base font-semibold text-[#12344d]">
                     Basic Information
@@ -416,34 +407,37 @@ const Add_author = ({ type: propType = "Add" }) => {
                     )}
                   </div>
 
-{/* EMAIL */}
-<div>
-  <label
-    htmlFor="email"
-    className="block mb-2 text-sm font-medium text-gray-900"
-  >
-    Email Address
-  </label>
+                  {/* EMAIL */}
+                  <div>
+                    <label
+                      htmlFor="email"
+                      className="block mb-2 text-sm font-medium text-gray-900"
+                    >
+                      Email Address
+                    </label>
 
-  <input
-    disabled={type === "View"}
-    type="email"
-    name="email"
-    id="email"
-    value={formData.email}
-    onChange={handleInputChange}
-    placeholder="Enter author email address"
-    className={`bg-gray-50 border text-gray-900 text-sm rounded-lg block w-full p-2.5 ${
-      errors.email ? "border-red-500" : "border-gray-300"
-    }`}
-  />
+                    <input
+                      disabled={type === "View"}
+                      type="email"
+                      name="email"
+                      id="email"
+                      value={formData.email}
+                      onChange={handleInputChange}
+                      placeholder="Enter author email address"
+                      className={`bg-gray-50 border text-gray-900 text-sm rounded-lg block w-full p-2.5 ${
+                        errors.email
+                          ? "border-red-500"
+                          : "border-gray-300"
+                      }`}
+                    />
 
-  {errors.email && (
-    <p className="text-red-500 text-xs mt-1">
-      {errors.email}
-    </p>
-  )}
-</div>
+                    {errors.email && (
+                      <p className="text-red-500 text-xs mt-1">
+                        {errors.email}
+                      </p>
+                    )}
+                  </div>
+
                   {/* SLUG */}
                   <div>
                     <label
@@ -460,7 +454,7 @@ const Add_author = ({ type: propType = "Add" }) => {
                       name="slug"
                       id="slug"
                       value={formData.slug}
-                      onChange={handleInputChange}
+                      onChange={handleSlugChange}
                       placeholder="author-name"
                       className={`bg-gray-50 border text-gray-900 text-sm rounded-lg block w-full p-2.5 ${
                         errors.slug
@@ -503,7 +497,6 @@ const Add_author = ({ type: propType = "Add" }) => {
 
                   {/* BIO */}
                   <div>
-
                     <label
                       htmlFor="bio"
                       className="block mb-2 text-sm font-medium text-gray-900"
@@ -512,7 +505,6 @@ const Add_author = ({ type: propType = "Add" }) => {
                     </label>
 
                     <div data-color-mode="light">
-
                       <MDEditor
                         value={formData.bio}
                         onChange={handleBioChange}
@@ -524,7 +516,6 @@ const Add_author = ({ type: propType = "Add" }) => {
                           disabled: type === "View",
                         }}
                       />
-
                     </div>
 
                     {errors.bio && (
@@ -532,14 +523,12 @@ const Add_author = ({ type: propType = "Add" }) => {
                         {errors.bio}
                       </p>
                     )}
-
                   </div>
                 </div>
               </div>
 
               {/* SOCIAL MEDIA */}
               <div className="border rounded-lg bg-white">
-
                 <div className="px-5 py-4 border-b bg-gray-50">
                   <h3 className="text-base font-semibold text-[#12344d]">
                     Social Links
@@ -617,19 +606,15 @@ const Add_author = ({ type: propType = "Add" }) => {
                       className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg block w-full p-2.5"
                     />
                   </div>
-
                 </div>
               </div>
             </div>
 
-            {/* =========================================
-                RIGHT SIDE
-            ========================================= */}
+            {/* RIGHT SIDE */}
             <div className="space-y-6">
 
               {/* PROFILE IMAGE */}
               <div className="border rounded-lg bg-white">
-
                 <div className="px-5 py-4 border-b bg-gray-50">
                   <h3 className="text-base font-semibold text-[#12344d]">
                     Profile Image
@@ -641,7 +626,6 @@ const Add_author = ({ type: propType = "Add" }) => {
                 </div>
 
                 <div className="p-5">
-
                   <div className="relative flex flex-col items-center justify-center border-2 border-dashed border-gray-300 rounded-lg p-5 min-h-[260px]">
 
                     {profilePreview ? (
@@ -660,6 +644,24 @@ const Add_author = ({ type: propType = "Add" }) => {
                           >
                             <FiX />
                           </button>
+                        )}
+
+                        {type !== "View" && (
+                          <label
+                            htmlFor="profile_image"
+                            className="mt-4 cursor-pointer bg-[#12344d] text-white text-sm px-4 py-2 rounded hover:bg-[#225a81]"
+                          >
+                            Change Image
+
+                            <input
+                              id="profile_image"
+                              type="file"
+                              name="profile_image"
+                              accept="image/jpeg,image/png,image/webp"
+                              onChange={handleImageChange}
+                              className="hidden"
+                            />
+                          </label>
                         )}
                       </>
                     ) : (
@@ -699,7 +701,6 @@ const Add_author = ({ type: propType = "Add" }) => {
                         )}
                       </>
                     )}
-
                   </div>
 
                   {errors.profileImage && (
@@ -707,19 +708,13 @@ const Add_author = ({ type: propType = "Add" }) => {
                       {errors.profileImage}
                     </p>
                   )}
-
                 </div>
               </div>
-
-            
-             
-
             </div>
           </div>
 
           {/* FOOTER BUTTON */}
           <div className="flex justify-end mt-6 pt-5 border-t">
-
             <Link
               href="/admin/authors"
               className="mr-3 px-5 py-2.5 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg hover:bg-gray-50"
@@ -744,9 +739,7 @@ const Add_author = ({ type: propType = "Add" }) => {
                   : "Add Author"}
               </button>
             )}
-
           </div>
-
         </form>
       </div>
     </div>

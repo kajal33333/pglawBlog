@@ -1,4 +1,6 @@
+
 "use client";
+
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -22,15 +24,6 @@ const Add_Category = ({ type }) => {
 
   const [errors, setErrors] = useState({});
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSlugManuallyEdited, setIsSlugManuallyEdited] = useState(false);
-
-  const generateSlug = (value) =>
-    value
-      .toLowerCase()
-      .trim()
-      .replace(/[^a-z0-9\s-]/g, "")
-      .replace(/\s+/g, "-")
-      .replace(/-+/g, "-");
 
   // Validation
   const validate = () => {
@@ -48,27 +41,22 @@ const Add_Category = ({ type }) => {
   };
 
   // Handle input changes
+  // Category name and slug are completely independent
   const handleInputChange = (e) => {
     const { name, value } = e.target;
 
-    if (name === "name") {
-      setFormData((prev) => ({
-        ...prev,
-        name: value,
-        slug: isSlugManuallyEdited ? prev.slug : generateSlug(value),
-      }));
-    } else if (name === "slug") {
-      setIsSlugManuallyEdited(true);
-      setFormData((prev) => ({
-        ...prev,
-        slug: generateSlug(value),
-      }));
-    } else {
-      setFormData((prev) => ({
-        ...prev,
-        [name]: value,
-      }));
-    }
+    setFormData((prev) => ({
+      ...prev,
+      [name]:
+        name === "slug"
+          ? value
+              .toLowerCase()
+              .trim()
+              .replace(/\s+/g, "-")
+              .replace(/[^a-z0-9-]/g, "")
+              .replace(/-+/g, "-")
+          : value,
+    }));
 
     setErrors((prev) => ({
       ...prev,
@@ -90,12 +78,21 @@ const Add_Category = ({ type }) => {
           description: data.description || "",
           status: data.status || "Active",
         });
-
-        setIsSlugManuallyEdited(true);
+      } else {
+        toast.error(
+          response?.data?.message || "Failed to fetch category details"
+        );
       }
     } catch (error) {
-      console.error("Failed to fetch category:", error);
-      toast.error("Failed to fetch category details");
+      console.error(
+        "Failed to fetch category:",
+        error?.response?.data || error.message
+      );
+
+      toast.error(
+        error?.response?.data?.message ||
+          "Failed to fetch category details"
+      );
     }
   };
 
@@ -103,6 +100,8 @@ const Add_Category = ({ type }) => {
     if ((type === "Edit" || type === "View") && id) {
       getSingleCategory(id);
     }
+
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id, type]);
 
   // Create / Update category
@@ -139,13 +138,22 @@ const Add_Category = ({ type }) => {
       }
 
       if (response?.data?.success) {
-        toast.success(response.data.message || "Category saved successfully");
+        toast.success(
+          response.data.message || "Category saved successfully"
+        );
+
         router.push("/admin/categories");
       } else {
-        toast.error(response?.data?.message || "Failed to save category");
+        toast.error(
+          response?.data?.message || "Failed to save category"
+        );
       }
     } catch (error) {
-      console.error("Category submission error:", error);
+      console.error(
+        "Category submission error:",
+        error?.response?.data || error.message
+      );
+
       toast.error(
         error?.response?.data?.message || "Failed to save category"
       );
@@ -154,12 +162,14 @@ const Add_Category = ({ type }) => {
     }
   };
 
-  // Shared common style for inputs, select, and textarea to keep them consistent
-  const commonInputStyles = "bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg block w-full p-2.5 focus:ring-blue-500 focus:border-blue-500";
+  // Common input styles
+  const commonInputStyles =
+    "bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg block w-full p-2.5 focus:ring-blue-500 focus:border-blue-500";
 
   return (
     <div className="p-4 sm:ml-52">
       <div className="p-4 border-2 shadow-xl rounded-lg mt-14">
+
         {/* Header Section */}
         <div className="flex justify-between items-center border-b pb-3 mb-4">
           <h2 className="text-xl text-[#12344d] font-bold">
@@ -174,15 +184,18 @@ const Add_Category = ({ type }) => {
           </Link>
         </div>
 
+        {/* FORM */}
         <form onSubmit={handleSubmit} className="mt-8">
           <div className="grid gap-4 sm:grid-cols-2 sm:gap-6">
-            {/* Name Input */}
+
+            {/* Category Name */}
             <div>
               <label
                 htmlFor="name"
                 className="block mb-2 text-sm font-medium text-gray-900"
               >
                 Category
+                <span className="text-red-500 ml-1">*</span>
               </label>
 
               <input
@@ -192,22 +205,27 @@ const Add_Category = ({ type }) => {
                 id="name"
                 value={formData.name}
                 onChange={handleInputChange}
-                placeholder="Enter name"
-                className={commonInputStyles}
+                placeholder="Enter category name"
+                className={`${commonInputStyles} ${
+                  errors.name ? "border-red-500" : ""
+                }`}
               />
 
               {errors.name && (
-                <p className="text-red-500 text-xs mt-1">{errors.name}</p>
+                <p className="text-red-500 text-xs mt-1">
+                  {errors.name}
+                </p>
               )}
             </div>
 
-            {/* Slug Input */}
+            {/* Category Slug */}
             <div>
               <label
                 htmlFor="slug"
                 className="block mb-2 text-sm font-medium text-gray-900"
               >
                 Category Slug
+                <span className="text-red-500 ml-1">*</span>
               </label>
 
               <input
@@ -218,15 +236,23 @@ const Add_Category = ({ type }) => {
                 value={formData.slug}
                 onChange={handleInputChange}
                 placeholder="Enter category slug"
-                className={commonInputStyles}
+                className={`${commonInputStyles} ${
+                  errors.slug ? "border-red-500" : ""
+                }`}
               />
 
-              {errors.slug && (
-                <p className="text-red-500 text-xs mt-1">{errors.slug}</p>
+              {errors.slug ? (
+                <p className="text-red-500 text-xs mt-1">
+                  {errors.slug}
+                </p>
+              ) : (
+                <p className="text-gray-400 text-xs mt-1">
+                  Only lowercase letters, numbers and hyphens.
+                </p>
               )}
             </div>
 
-            {/* Status Input */}
+            {/* Status */}
             <div>
               <label
                 htmlFor="status"
@@ -248,7 +274,7 @@ const Add_Category = ({ type }) => {
               </select>
             </div>
 
-            {/* Description Input */}
+            {/* Description */}
             <div>
               <label
                 htmlFor="description"
@@ -272,23 +298,25 @@ const Add_Category = ({ type }) => {
 
           {/* Submit Button */}
           <div className="flex justify-end mt-3">
-            <button
-              type="submit"
-              disabled={isSubmitting || type === "View"}
-              className={`inline-flex items-center px-5 py-2.5 mt-4 text-sm font-medium text-white rounded-lg focus:outline-none transition duration-300 ${
-                isSubmitting || type === "View"
-                  ? "bg-[#225a81]"
-                  : "bg-[#12344d]"
-              }`}
-            >
-              {isSubmitting ? (
-                <ButtonLoader />
-              ) : type === "Edit" ? (
-                "Update Category"
-              ) : (
-                "Add Category"
-              )}
-            </button>
+            {type !== "View" && (
+              <button
+                type="submit"
+                disabled={isSubmitting}
+                className={`inline-flex items-center px-5 py-2.5 mt-4 text-sm font-medium text-white rounded-lg focus:outline-none transition duration-300 ${
+                  isSubmitting
+                    ? "bg-[#225a81]"
+                    : "bg-[#12344d] hover:bg-[#225a81]"
+                }`}
+              >
+                {isSubmitting ? (
+                  <ButtonLoader />
+                ) : type === "Edit" ? (
+                  "Update Category"
+                ) : (
+                  "Add Category"
+                )}
+              </button>
+            )}
           </div>
         </form>
       </div>

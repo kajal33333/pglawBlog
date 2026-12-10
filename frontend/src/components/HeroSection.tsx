@@ -46,17 +46,23 @@ export default function HeroSection() {
         </motion.div>
 
         {/* Muted cinematic legal video, with the still image above as its fallback. */}
-        <video
-  autoPlay
-  loop
-  muted
-  playsInline
-  preload="auto"
-  poster={siteContent.hero.imageSrc}
-  className="absolute inset-0 h-full w-full object-cover brightness-110 saturate-100 contrast-100"
->
-  <source src="/videos/office_pglaw.mp4" type="video/mp4" />
-</video>
+        <div className="absolute inset-0">
+  <video
+    autoPlay
+    loop
+    muted
+    playsInline
+    preload="auto"
+    poster={siteContent.hero.imageSrc}
+    className="absolute inset-0 h-full w-full object-cover"
+  >
+    <source src="/videos/office_pglaw.mp4" type="video/mp4" />
+  </video>
+
+  {/* Full Black Overlay */}
+  <div className="absolute inset-0 bg-black/30"></div>
+</div>
+
 
         {/* Deep Brand Gradient Overlay */}
         <div
