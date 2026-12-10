@@ -1,0 +1,172 @@
+{
+  "heroSection": {
+    "subtitle": "What Our Guests Say",
+    "title": "Community Love",
+    "description": "See what the community is saying about Royal Expeditions. Share the love!"
+  },
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Harold H",
+      "date": "Jul 05, 2025",
+      "rating": 5,
+      "featured": false,
+      "text": "This trip involved visiting religious sites and festivals in Varanasi, and northern India. This required much coordination for drivers of three vehicles, air flights and lodging. This all went off without a flaw. The drivers were all excellent polite and accommodating. I also had a medical emergency on this trip, which could not have been handled any better. I sincerely appreciate all their efforts and helping me with this situation.",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 2,
+      "name": "Janice A",
+      "date": "May 11, 2025",
+      "rating": 5,
+      "featured": false,
+      "text": "Royal Expeditions was exceptional! The trip was well organized with lovely accommodations. The transfers and drivers were wonderful. The attention to detail and the quality of the experience was top notch. I would highly recommend Royal Expeditions for a trip to India!",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 3,
+      "name": "Rafael O",
+      "date": "",
+      "rating": 5,
+      "featured": false,
+      "text": "Great experience! Royal Expeditions helped us do the planning and selecting hotel and activities according to our needs in a very professional way. During the trip, every detail was taken care of. Vijendra was always available and solved every request with proficiency and warmth. I would not hesitate in recommend Royal expeditions and certainly will look for them in a next visit to India or the region.",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 4,
+      "name": "Christine S",
+      "date": "Mar 10, 2025",
+      "rating": 5,
+      "featured": false,
+      "text": "Our visit to Lucknow was fabulous. The history and unique culture of Lucknow was enhanced by our guide and drivers. We experienced the most wonderful kindness and hospitality wherever went. All flight arrangements, transfers and drive from Jaipur to Delhi were perfect.",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 5,
+      "name": "Charles C",
+      "date": "",
+      "rating": 5,
+      "featured": false,
+      "text": "We were entirely satisfied with the planning and execution of our trip in Rajasthan. We had extensive exchanges with the agency who were most helpful and took account of our particular requests when putting together our itinerary. One of our specific concerns had been the driving and in this respect both the vehicle and the driver were perfect; we felt very secure in his hands. It was also reassuring to have a representative of the agency meet us at each destination. All in all we can thoroughly recommend Royal Expeditions and their team.",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 6,
+      "name": "Sally M",
+      "date": "",
+      "rating": 5,
+      "featured": false,
+      "text": "We enjoyed our trip very much. Our driver, Ansari, was excellent: a careful driver, thoughtful, attentive and thoroughly professional. The guides were informative and made our visits interesting and stimulating. Accommodations were varied and comfortable. We were able to see the best of Kerala in a short time. Very satisfied.",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 7,
+      "name": "Tracey D",
+      "date": "Nov 14, 2024",
+      "rating": 5,
+      "featured": false,
+      "text": "I had an excellent holiday, the hotels and food were superbe, the guides were full of enthousiasme. So much history and beautiful temples to visit. Our driver was the top of the top and made our holiday enjoyable and so easy !!! Thanks to all the wonderful people and the excellent organisation.",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 8,
+      "name": "Virginia F",
+      "date": "Jun 12, 2024",
+      "rating": 5,
+      "featured": false,
+      "text": "We enjoyed the trip immensely. Our local guides were complete professionals - friendly, engaging and knowledgeable. The drivers were excellent. I saw and experienced a wondrous country and culture, something I will never forget. The only thing I would suggest would be to provide a list with each of the names of our local guides. I believe it is more respectful and cordial to refer to someone by their name, and it can be a challenge to hear and understand names and pronunciation accurately. To see the names written on the itinerary is a helpful reference during the trip, as well as afterward when recounting the trip with friends and family. Thanks very much for everything.",
+      "profileImage": null,
+      "images": []
+    },
+    
+    {
+      "id": 10,
+      "name": "Scott B",
+      "date": "Jan 20, 2024",
+      "rating": 5,
+      "featured": true,
+      "text": "Royal Expeditions created a fabulous experience in India for our family. To the initial request and suggestion, the team responded with a great outline together with some excellent ideas for how to enrich the trip. On the ground, we felt well cared for and the team were quick to make adjustments when events required them. This was a holiday which has created memories that will last a lifetime. I'd recommend the Royal Expeditions team to others without hesitation.",
+      "profileImage": "/images/testimonials/scott_b.png",
+      "images": []
+    },
+    {
+      "id": 11,
+      "name": "Jane G",
+      "date": "Jan 08, 2024",
+      "rating": 5,
+      "featured": false,
+      "text": "We saw Gandhi's home, an overview of the city, a museum and a \"slum\" tour. Great introduction to Mumbai- thank you.",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 12,
+      "name": "Carol E",
+      "date": "Nov 27, 2023",
+      "rating": 5,
+      "featured": false,
+      "text": "We had a crazy, fantastic time in India. Ram and his colleagues at Royal Expeditions were brilliant and very professional, pick ups and transfers worked well and the guides enjoyed telling us about the history of the palaces and Taj Mahal. Enjoyed looking for tigers and other animals in Ranthambore National park and we were well looked after by the staff at Dev Vilas. The food was delicious. Thank you Royal Expeditions for arranging our brilliant first week in India and the transfers back to Delhi and the airport after our horse riding safari finished.",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 13,
+      "name": "Diana S",
+      "date": "Oct 19, 2023",
+      "rating": 5,
+      "featured": false,
+      "text": "We had an amazing time with Shivani and Sanjay. Not only did we get to see all of the sites, but their knowledge of the history and culture in India was over the top. Looking forward to coming back!",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 14,
+      "name": "Chris Bowman",
+      "date": "2 years ago",
+      "rating": 5,
+      "featured": false,
+      "text": "Royal Expeditions did a fantastic job for us. We gave them a draft itinerary for a trip through southern Rajasthan which they further developed for us, suggesting alternative stops and hotels. Their selection was wonderful, as was their organization of our program. Every connection worked smoothly, the hotels were both interesting and comfortable, flight arrangements perfect, our drivers a delight to be with. When we had to change our program due to illness, they handled the reprogramming flawlessly. Royal Expeditions provide the most wonderful service and are a delight to work with. Don't go to India without availing of their services.",
+      "profileImage": null,
+      "images": []
+    },
+    {
+      "id": 15,
+      "name": "Tara Bloomberg",
+      "date": "2 years ago",
+      "rating": 5,
+      "featured": false,
+      "text": "Royal expeditions just helped us plan a trip to southern India. Their services were excellent. They made suggestions for all kinds of options of things to do and places to go. All of the drivers and guides were outstanding. Their hotel recommendations all worked out very well. They broke down each charge in detail so we knew exactly what we were paying for. I would not hesitate to recommend their services!",
+      "profileImage": null,
+      "images": [
+        "/images/testimonials/tara_bloomberg_1.png",
+        "/images/testimonials/tara_bloomberg_2.png",
+        "/images/testimonials/tara_bloomberg_3.png",
+        "/images/testimonials/tara_bloomberg_4.png",
+        "/images/testimonials/tara_bloomberg_5.png"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Lady JB Owen",
+      "date": "2 years ago",
+      "rating": 5,
+      "featured": false,
+      "text": "The Royal Expeditions and their team went over and above to create a life-changing experience for myself and my guests. Every moment was taken care of to the finest details. The level of quality, experience, and exceptional service was the best I have ever received. Every hotel was outstanding, every excursion was something unique and special, every guide was personal and made us feel right at home. From the Temples, to the Taj Mahal, to the Palace, to the markets, to the elephants, to the historic sites, each day was more magical than the next. I have extremely high expectations and all of them were met. I'm already planning my next tour with them.",
+      "profileImage": null,
+      "images": [
+        "/images/testimonials/lady_jb_owen_1.png",
+        "/images/testimonials/lady_jb_owen_2.png",
+        "/images/testimonials/lady_jb_owen_3.png",
+        "/images/testimonials/lady_jb_owen_4.png",
+        "/images/testimonials/lady_jb_owen_5.png"
+      ]
+    }
+  ]
+}

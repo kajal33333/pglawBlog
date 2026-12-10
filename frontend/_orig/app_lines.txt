@@ -1,0 +1,655 @@
+﻿-lg p-8 text-center",children:[
+s.jsx("div",{className:"w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4",children:
+s.jsx("svg",{className:"w-8 h-8 text-red-600",fill:"none",stroke:"currentColor",viewBox:"0 0 24 24",children:
+s.jsx("path",{strokeLinecap:"round",strokeLinejoin:"round",strokeWidth:2,d:"M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"})})}),
+s.jsx("h1",{className:"text-2xl font-serif font-bold text-gray-900 mb-4",children:"Something went wrong"}),
+s.jsx("p",{className:"text-gray-600 font-sans mb-6",children:"We apologize for the inconvenience. Our team has been notified and is working to resolve the issue."}),
+s.jsxs("p",{className:"text-sm text-gray-500 font-sans mb-6",children:["Reference ID: ",this.state.errorId]}),
+s.jsx("button",{onClick:()=>window.location.reload(),className:"bg-primary-800 hover:bg-gold-500 text-white px-6 py-3 rounded-lg font-sans font-semibold transition-colors duration-300",children:"Reload Page"})]})}):this.props.children}}
+const xh=()=>
+s.jsxs("div",{className:"fixed inset-0 flex items-center justify-center z-50 animate-fade-in bg-cover bg-center bg-no-repeat",style:{backgroundImage:"url(https://res.cloudinary.com/dy6kuab8e/image/upload/v1758105988/5th_wjev73.jpg)"},children:[
+s.jsx("div",{className:"absolute inset-0 bg-black/40"}),
+s.jsxs("div",{className:"text-center",children:[
+s.jsx("img",{src:"https://res.cloudinary.com/do5mozpya/image/upload/v1757693393/pg_it9y9f.png",alt:"PG Law Office Logo",className:"w-32 h-32 mx-auto mb-6 animate-glow relative z-10"}),
+s.jsx("h1",{className:"text-4xl md:text-6xl font-serif font-bold text-gold-500 mb-4 animate-fade-in-up relative z-10",children:"PG Law Office"})]})]});var vh={xmlns:"http://www.w3.org/2000/svg",width:24,height:24,viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:2,strokeLinecap:"round",strokeLinejoin:"round"};
+const yh=e=>e.replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase().trim(),B=(e,t)=>{
+const n=v.forwardRef(({color:r="currentColor",size:l=24,strokeWidth:i=2,absoluteStrokeWidth:o,className:a="",children:u,...c},p)=>v.createElement("svg",{ref:p,...vh,width:l,height:l,stroke:r,strokeWidth:o?Number(i)*24/Number(l):i,className:["lucide",`lucide-${yh(e)}`,a].join(" "),...c},[...t.map(([g,h])=>v.createElement(g,h)),...Array.isArray(u)?u:[u]]));return n.displayName=`${e}`,n};
+const wh=B("ArrowRight",[["path",{d:"M5 12h14",key:"1ays0h"}],["path",{d:"m12 5 7 7-7 7",key:"xquz4c"}]]);
+const Cl=B("Award",[["circle",{cx:"12",cy:"8",r:"6",key:"1vp47v"}],["path",{d:"M15.477 12.89 17 22l-5-3-5 3 1.523-9.11",key:"em7aur"}]]);
+const jh=B("BookOpen",[["path",{d:"M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z",key:"vv98re"}],["path",{d:"M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z",key:"1cyq3y"}]]);
+const vo=B("Building2",[["path",{d:"M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z",key:"1b4qmf"}],["path",{d:"M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2",key:"i71pzd"}],["path",{d:"M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2",key:"10jefs"}],["path",{d:"M10 6h4",key:"1itunk"}],["path",{d:"M10 10h4",key:"tcdvrf"}],["path",{d:"M10 14h4",key:"kelpxr"}],["path",{d:"M10 18h4",key:"1ulq68"}]]);
+const Nh=B("Calculator",[["rect",{width:"16",height:"20",x:"4",y:"2",rx:"2",key:"1nb95v"}],["line",{x1:"8",x2:"16",y1:"6",y2:"6",key:"x4nwl0"}],["line",{x1:"16",x2:"16",y1:"14",y2:"18",key:"wjye3r"}],["path",{d:"M16 10h.01",key:"1m94wz"}],["path",{d:"M12 10h.01",key:"1nrarc"}],["path",{d:"M8 10h.01",key:"19clt8"}],["path",{d:"M12 14h.01",key:"1etili"}],["path",{d:"M8 14h.01",key:"6423bh"}],["path",{d:"M12 18h.01",key:"mhygvu"}],["path",{d:"M8 18h.01",key:"lrp35t"}]]);
+const kh=B("Calendar",[["path",{d:"M8 2v4",key:"1cmpym"}],["path",{d:"M16 2v4",key:"4m81vk"}],["rect",{width:"18",height:"18",x:"3",y:"4",rx:"2",key:"1hopcy"}],["path",{d:"M3 10h18",key:"8toen8"}]]);
+const Sh=B("Check",[["path",{d:"M20 6 9 17l-5-5",key:"1gmf2c"}]]);
+const Eh=B("Clock",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["polyline",{points:"12 6 12 12 16 14",key:"68esgv"}]]);
+const Gn=B("FileText",[["path",{d:"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z",key:"1rqfz7"}],["path",{d:"M14 2v4a2 2 0 0 0 2 2h4",key:"tnqrlb"}],["path",{d:"M10 9H8",key:"b1mrlr"}],["path",{d:"M16 13H8",key:"t4e002"}],["path",{d:"M16 17H8",key:"z1uh3a"}]]);
+const Ch=B("Filter",[["polygon",{points:"22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3",key:"1yg77f"}]]);
+const fd=B("Gavel",[["path",{d:"m14.5 12.5-8 8a2.119 2.119 0 1 1-3-3l8-8",key:"15492f"}],["path",{d:"m16 16 6-6",key:"vzrcl6"}],["path",{d:"m8 8 6-6",key:"18bi4p"}],["path",{d:"m9 7 8 8",key:"5jnvq1"}],["path",{d:"m21 11-8-8",key:"z4y7zo"}]]);
+const xs=B("GraduationCap",[["path",{d:"M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z",key:"j76jl0"}],["path",{d:"M22 10v6",key:"1lu8f3"}],["path",{d:"M6 12.5V16a6 3 0 0 0 12 0v-3.5",key:"1r8lef"}]]);
+const Ph=B("Instagram",[["rect",{width:"20",height:"20",x:"2",y:"2",rx:"5",ry:"5",key:"2e1cvw"}],["path",{d:"M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z",key:"9exkf1"}],["line",{x1:"17.5",x2:"17.51",y1:"6.5",y2:"6.5",key:"r4j83e"}]]);
+const Lh=B("Linkedin",[["path",{d:"M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z",key:"c2jq9f"}],["rect",{width:"4",height:"12",x:"2",y:"9",key:"mk3on5"}],["circle",{cx:"4",cy:"4",r:"2",key:"bt5ra8"}]]);
+const pd=B("Mail",[["rect",{width:"20",height:"16",x:"2",y:"4",rx:"2",key:"18n3k1"}],["path",{d:"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7",key:"1ocrg3"}]]);
+const el=B("MapPin",[["path",{d:"M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z",key:"2oe9fu"}],["circle",{cx:"12",cy:"10",r:"3",key:"ilqhr7"}]]);
+const Rh=B("Menu",[["line",{x1:"4",x2:"20",y1:"12",y2:"12",key:"1e0a9i"}],["line",{x1:"4",x2:"20",y1:"6",y2:"6",key:"1owob3"}],["line",{x1:"4",x2:"20",y1:"18",y2:"18",key:"yk5zj1"}]]);
+const md=B("Phone",[["path",{d:"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z",key:"foiqr5"}]]);
+const St=B("Scale",[["path",{d:"m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z",key:"7g6ntu"}],["path",{d:"m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z",key:"ijws7r"}],["path",{d:"M7 21h10",key:"1b0cd5"}],["path",{d:"M12 3v18",key:"108xh3"}],["path",{d:"M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2",key:"3gwbw2"}]]);
+const _h=B("Search",[["circle",{cx:"11",cy:"11",r:"8",key:"4ej97u"}],["path",{d:"m21 21-4.3-4.3",key:"1qie3q"}]]);
+const zh=B("Shield",[["path",{d:"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",key:"oel41y"}]]);
+const Th=B("User",[["path",{d:"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2",key:"975kel"}],["circle",{cx:"12",cy:"7",r:"4",key:"17ys0d"}]]);
+const Pl=B("Users",[["path",{d:"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2",key:"1yyitq"}],["circle",{cx:"9",cy:"7",r:"4",key:"nufk8"}],["path",{d:"M22 21v-2a4 4 0 0 0-3-3.87",key:"kshegd"}],["path",{d:"M16 3.13a4 4 0 0 1 0 7.75",key:"1da9ce"}]]);
+const Mh=B("X",[["path",{d:"M18 6 6 18",key:"1bl5f8"}],["path",{d:"m6 6 12 12",key:"d8bk6v"}]]),Ih=({onAccept:e})=>{const[t,n]=v.useState(!0),[r,l]=v.useState(!1),i=()=>{l(!0),setTimeout(()=>{e()},500)};return 
+s.jsxs("div",{className:`fixed inset-0 flex items-center justify-center z-50 p-4 transition-opacity duration-500 bg-cover bg-center bg-no-repeat ${r?"opacity-0":"opacity-100 animate-fade-in"}`,style:{backgroundImage:"url(https://res.cloudinary.com/dy6kuab8e/image/upload/v1758105988/5th_wjev73.jpg)"},children:[
+s.jsx("div",{className:"absolute inset-0 bg-black/70"}),
+s.jsx("div",{className:`bg-white rounded-lg shadow-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto transition-transform duration-500 ${r?"scale-95 opacity-0":"scale-100 opacity-100"} relative z-10`,children:
+s.jsxs("div",{className:"p-8 md:p-12",children:[
+s.jsx("h1",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-8 text-center",children:"Disclaimer"}),
+s.jsxs("div",{className:"space-y-6 text-gray-700 font-sans leading-relaxed",children:[
+s.jsxs("p",{children:["The Bar Council of India strictly prohibits advocates from soliciting or advertising in any manner. By accessing this website, ",
+s.jsx("strong",{children:"www.pglawoffice.co.in"}),", you acknowledge and confirm that you are seeking information about PG Law Office of your own accord. PG Law Office and its members have not, directly or indirectly, solicited, advertised, or induced you to visit this website."]}),
+s.jsx("p",{children:"The information provided on this website is for general informational purposes only and should not be construed as legal advice. PG Law Office shall not be responsible for any consequences arising from reliance on the material or information published herein."}),
+s.jsx("p",{children:"All content on this website is the intellectual property of PG Law Office."}),
+s.jsx("p",{children:"Accessing this website or communicating with PG Law Office through it does not create a lawyer–client relationship. Any information provided shall not be treated as privileged or confidential until a formal engagement is established."}),
+s.jsx("p",{className:"font-semibold",children:'By clicking "Proceed to Website", you acknowledge that you have read and understood the above.'})]}),
+s.jsxs("div",{className:"mt-8 pt-6 border-t border-gray-200",children:[
+s.jsxs("div",{className:"flex items-center space-x-3 mb-6",children:[
+s.jsx("button",{onClick:()=>n(!t),className:`w-6 h-6 border-2 rounded flex items-center justify-center transition-all duration-300 ${t?"bg-primary-800 border-primary-800":"border-gray-300 hover:border-primary-800"}`,children:t&&
+s.jsx(Sh,{className:"w-4 h-4 text-white"})}),
+s.jsx("label",{onClick:()=>n(!t),className:"font-sans text-gray-700 cursor-pointer select-none",children:"I accept the above."})]}),
+s.jsx("div",{className:"text-center",children:
+s.jsx("button",{onClick:i,className:"bg-primary-800 hover:bg-gold-500 text-white px-8 py-4 rounded-lg font-sans font-semibold text-lg transition-all duration-300 transform hover:scale-105 cursor-pointer",children:"Proceed to Website"})})]})]})})]})},Oh=()=>{const[e,t]=v.useState(!1),[n,r]=v.useState(!1),l=it();v.useEffect(()=>{
+const u=()=>{r(window.scrollY>10)};return window.addEventListener("scroll",u),()=>window.removeEventListener("scroll",u)},[]),v.useEffect(()=>{t(!1)},[l]);
+const i=[{name:"Home",path:"/"},{name:"About",path:"/about"},{name:"Team",path:"/attorneys"},{name:"Services",path:"/services"},{name:"Resources",path:"/resources"},{name:"Contact",path:"/contact"}],a=!(l.pathname==="/")||n;return 
+s.jsx("header",{className:`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${a?"bg-white shadow-lg":"bg-transparent"}`,children:
+s.jsxs("nav",{className:"container mx-auto px-4 py-4",children:[
+s.jsxs("div",{className:"flex items-center justify-between",children:[
+s.jsxs(oe,{to:"/",className:"flex items-center space-x-3",children:[
+s.jsx("img",{src:"https://res.cloudinary.com/do5mozpya/image/upload/v1757693393/pg_it9y9f.png",alt:"PG Law Office",className:"w-12 h-12"}),
+s.jsx("span",{className:`font-serif text-xl font-bold transition-colors duration-300 ${a?"text-primary-800":"text-white"}`,children:"PG Law Office"})]}),
+s.jsx("div",{className:"hidden md:flex space-x-8",children:i.map(u=>
+s.jsx(oe,{to:u.path,className:`font-sans font-medium transition-all duration-300 hover:text-gold-500 ${a?"text-gray-700":"text-white"} ${l.pathname===u.path?"text-gold-500":""}`,children:u.name},u.name))}),
+s.jsx("button",{onClick:()=>t(!e),className:`md:hidden p-2 transition-colors duration-300 ${a?"text-gray-700":"text-white"}`,children:e?
+s.jsx(Mh,{size:24}):
+s.jsx(Rh,{size:24})})]}),e&&
+s.jsx("div",{className:"md:hidden absolute top-full left-0 right-0 bg-white shadow-lg border-t",children:
+s.jsx("div",{className:"py-4",children:i.map(u=>
+s.jsx(oe,{to:u.path,className:`block px-4 py-3 font-sans font-medium transition-colors duration-300 hover:text-gold-500 hover:bg-gray-50 ${l.pathname===u.path?"text-gold-500 bg-gray-50":"text-gray-700"}`,children:u.name},u.name))})})]})})},Dh=()=>
+s.jsx("footer",{className:"bg-primary-800 text-white",children:
+s.jsxs("div",{className:"container mx-auto px-4 py-12",children:[
+s.jsxs("div",{className:"grid grid-cols-1 md:grid-cols-4 gap-8",children:[
+s.jsxs("div",{className:"col-span-1 md:col-span-2",children:[
+s.jsxs("div",{className:"flex items-center space-x-3 mb-4",children:[
+s.jsx("img",{src:"https://res.cloudinary.com/do5mozpya/image/upload/v1757693393/pg_it9y9f.png",alt:"PG Law Office",className:"w-12 h-12"}),
+s.jsx("span",{className:"font-serif text-2xl font-bold text-gold-500",children:"PG Law Office"})]}),
+s.jsx("p",{className:"text-gray-300 mb-6 font-sans leading-relaxed",children:"Delivering outcomes that matter - with integrity and foresight. Trusted legal expertise with over 10 years of experience."}),
+s.jsxs("div",{className:"flex space-x-4",children:[
+s.jsx("a",{href:"https://www.instagram.com/pglawoffice/",target:"_blank",rel:"noopener noreferrer",className:"bg-gray-700 p-3 rounded-full hover:bg-gold-500 transition-colors duration-300",children:
+s.jsx(Ph,{size:20})}),
+s.jsx("a",{href:"https://www.linkedin.com/company/pg-law-office/",target:"_blank",rel:"noopener noreferrer",className:"bg-gray-700 p-3 rounded-full hover:bg-gold-500 transition-colors duration-300",children:
+s.jsx(Lh,{size:20})})]})]}),
+s.jsxs("div",{children:[
+s.jsx("h3",{className:"font-serif text-lg font-semibold text-gold-500 mb-4",children:"Quick Links"}),
+s.jsxs("ul",{className:"space-y-2 font-sans",children:[
+s.jsx("li",{children:
+s.jsx(oe,{to:"/about",className:"text-gray-300 hover:text-gold-500 transition-colors duration-300",children:"About"})}),
+s.jsx("li",{children:
+s.jsx(oe,{to:"/services",className:"text-gray-300 hover:text-gold-500 transition-colors duration-300",children:"Services"})}),
+s.jsx("li",{children:
+s.jsx(oe,{to:"/attorneys",className:"text-gray-300 hover:text-gold-500 transition-colors duration-300",children:"Team"})}),
+s.jsx("li",{children:
+s.jsx(oe,{to:"/resources",className:"text-gray-300 hover:text-gold-500 transition-colors duration-300",children:"Resources"})}),
+s.jsx("li",{children:
+s.jsx(oe,{to:"/contact",className:"text-gray-300 hover:text-gold-500 transition-colors duration-300",children:"Contact"})})]})]}),
+s.jsxs("div",{children:[
+s.jsx("h3",{className:"font-serif text-lg font-semibold text-gold-500 mb-4",children:"Contact"}),
+s.jsxs("div",{className:"space-y-3 font-sans",children:[
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(md,{size:18,className:"text-gold-500 mt-1 flex-shrink-0"}),
+s.jsx("span",{className:"text-gray-300",children:"+91 9958123005"})]}),
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(pd,{size:18,className:"text-gold-500 mt-1 flex-shrink-0"}),
+s.jsx("span",{className:"text-gray-300",children:"pranav@pglawoffice.co.in"})]}),
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(el,{size:18,className:"text-gold-500 mt-1 flex-shrink-0"}),
+s.jsx("span",{className:"text-gray-300 text-sm",children:"608, ICONIC Tower, Sector 62, NOIDA, U.P.-201301"})]})]})]})]}),
+s.jsx("div",{className:"border-t border-gray-700 mt-8 pt-8 text-center",children:
+s.jsxs("div",{className:"flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0",children:[
+s.jsxs("p",{className:"text-gray-400 font-sans text-sm",children:["© ",new Date().getFullYear()," PG Law Office. All rights reserved."]}),
+s.jsxs("div",{className:"flex space-x-6 text-sm font-sans",children:[
+s.jsx(oe,{to:"#",className:"text-gray-400 hover:text-gold-500 transition-colors duration-300",children:"Privacy Policy"}),
+s.jsx(oe,{to:"#",className:"text-gray-400 hover:text-gold-500 transition-colors duration-300",children:"Disclaimer"})]})]})})]})}),Da=({end:e,duration:t=3500,suffix:n="",className:r=""})=>{const[l,i]=v.useState(0),[o,a]=v.useState(!1),u=v.useRef(null);return v.useEffect(()=>{
+const c=new IntersectionObserver(p=>{p[0].isIntersecting&&a(!0)},{threshold:.5});return u.current&&c.observe(u.current),()=>c.disconnect()},[]),v.useEffect(()=>{if(!o)return;
+const c=Date.now(),p=0,g=()=>{
+const h=Date.now()-c,y=Math.min(h/t,1),w=1-Math.pow(1-y,3),x=Math.floor(p+(e-p)*w);i(x),y<1&&requestAnimationFrame(g)};g()},[o,e,t]),
+s.jsxs("span",{ref:u,className:r,children:[l,n]})},_=({children:e,className:t="",delay:n=0,direction:r="up"})=>{const[l,i]=v.useState(!1),o=v.useRef(null);v.useEffect(()=>{
+const u=new IntersectionObserver(c=>{c[0].isIntersecting&&setTimeout(()=>i(!0),n)},{threshold:.1});return o.current&&u.observe(o.current),()=>u.disconnect()},[n]);
+const a=()=>{if(!l)return"opacity-0";switch(r){case"up":return"animate-fade-in-up";case"down":return"animate-fade-in-down";case"left":return"animate-slide-in-left";case"right":return"animate-slide-in-right";default:return"animate-fade-in"}};return 
+s.jsx("div",{ref:o,className:`transition-all duration-800 ${a()} ${t}`,children:e})},Ah=()=>{
+const e=()=>{
+const t=document.getElementById("services");t&&t.scrollIntoView({behavior:"smooth"})};return 
+s.jsxs("div",{className:"animate-fade-in",children:[
+s.jsxs("section",{className:"relative h-screen flex items-center justify-center overflow-hidden",children:[
+s.jsx("div",{className:"absolute inset-0 bg-cover bg-center bg-no-repeat",style:{backgroundImage:"url(https://res.cloudinary.com/dy6kuab8e/image/upload/v1758105988/5th_wjev73.jpg)"}}),
+s.jsx("div",{className:"absolute inset-0 bg-black/60"}),
+s.jsxs("div",{className:"relative z-10 text-center text-white max-w-4xl px-4",children:[
+s.jsx("h1",{className:"font-serif text-5xl md:text-7xl font-bold mb-6 text-gold-500 animate-fade-in-down",children:"PG Law Offices"}),
+s.jsx("p",{className:"text-xl md:text-2xl mb-8 font-sans animate-fade-in-up",children:"Integrity. Precision. Outcomes that matter."}),
+s.jsx("button",{onClick:e,className:"bg-primary-800 hover:bg-gold-500 text-white px-8 py-4 rounded-lg text-lg font-sans font-semibold transition-all duration-300 transform hover:scale-105 animate-fade-in-up",children:"Explore Our Practice"})]})]}),
+s.jsx("section",{className:"py-16 bg-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-6",children:"About PG Law Offices"}),
+s.jsx("p",{className:"text-lg text-gray-700 font-sans leading-relaxed",children:"Founded by Adv. Pranav Gupta, PG Law Offices stands as a beacon of legal excellence, combining deep expertise with unwavering integrity. We deliver strategic legal solutions across complex commercial disputes, insolvency matters, and real estate litigation, backed by over a decade of experience in India's highest courts."})]})})})}),
+s.jsx("section",{className:"py-16 bg-gray-50",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsxs("div",{className:"grid grid-cols-1 md:grid-cols-3 gap-8",children:[
+s.jsx(_,{direction:"up",delay:100,children:
+s.jsxs("div",{className:"text-center p-8 bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300",children:[
+s.jsx("div",{className:"w-16 h-16 bg-gold-500/10 rounded-full flex items-center justify-center mx-auto mb-4",children:
+s.jsx(Cl,{className:"w-8 h-8 text-gold-500"})}),
+s.jsx("h3",{className:"font-serif text-4xl font-bold text-primary-800 mb-2",children:
+s.jsx(Da,{end:10,suffix:"+"})}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"Years' Experience"})]})}),
+s.jsx(_,{direction:"up",delay:200,children:
+s.jsxs("div",{className:"text-center p-8 bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300",children:[
+s.jsx("div",{className:"w-16 h-16 bg-gold-500/10 rounded-full flex items-center justify-center mx-auto mb-4",children:
+s.jsx(Pl,{className:"w-8 h-8 text-gold-500"})}),
+s.jsx("h3",{className:"font-serif text-4xl font-bold text-primary-800 mb-2",children:
+s.jsx(Da,{end:100,suffix:"+"})}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"Clients Advised"})]})}),
+s.jsx(_,{direction:"up",delay:300,children:
+s.jsxs("div",{className:"text-center p-8 bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300",children:[
+s.jsx("div",{className:"w-16 h-16 bg-gold-500/10 rounded-full flex items-center justify-center mx-auto mb-4",children:
+s.jsx(St,{className:"w-8 h-8 text-gold-500"})}),
+s.jsx("h3",{className:"font-serif text-2xl font-bold text-primary-800 mb-2",children:"Supreme Court"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"Cases before NCLT, NCLAT, High Courts"})]})})]})})}),
+s.jsx("section",{id:"services",className:"py-16 bg-white",children:
+s.jsxs("div",{className:"container mx-auto px-4",children:[
+s.jsx(_,{children:
+s.jsxs("div",{className:"text-center mb-12",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-4",children:"Our Practice Areas"}),
+s.jsx("p",{className:"text-lg text-gray-600 font-sans",children:"Comprehensive legal services tailored to your needs"})]})}),
+s.jsxs("div",{className:"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6",children:[
+s.jsx(_,{direction:"up",delay:100,children:
+s.jsxs("div",{className:"p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all duration-300 hover:border-gold-500 group",children:[
+s.jsx("div",{className:"w-12 h-12 bg-primary-800 rounded-lg flex items-center justify-center mb-4 group-hover:bg-gold-500 transition-colors duration-300",children:
+s.jsx(vo,{className:"w-6 h-6 text-white"})}),
+s.jsx("h3",{className:"font-serif text-lg font-semibold text-primary-800 mb-2",children:"Insolvency & Bankruptcy"}),
+s.jsx("p",{className:"text-gray-600 font-sans text-sm",children:"CIRPs, restructuring, NCLT/NCLAT matters"})]})}),
+s.jsx(_,{direction:"up",delay:200,children:
+s.jsxs("div",{className:"p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all duration-300 hover:border-gold-500 group",children:[
+s.jsx("div",{className:"w-12 h-12 bg-primary-800 rounded-lg flex items-center justify-center mb-4 group-hover:bg-gold-500 transition-colors duration-300",children:
+s.jsx(Gn,{className:"w-6 h-6 text-white"})}),
+s.jsx("h3",{className:"font-serif text-lg font-semibold text-primary-800 mb-2",children:"Real Estate Litigation"}),
+s.jsx("p",{className:"text-gray-600 font-sans text-sm",children:"RERA disputes, developer–buyer conflicts"})]})}),
+s.jsx(_,{direction:"up",delay:300,children:
+s.jsxs("div",{className:"p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all duration-300 hover:border-gold-500 group",children:[
+s.jsx("div",{className:"w-12 h-12 bg-primary-800 rounded-lg flex items-center justify-center mb-4 group-hover:bg-gold-500 transition-colors duration-300",children:
+s.jsx(fd,{className:"w-6 h-6 text-white"})}),
+s.jsx("h3",{className:"font-serif text-lg font-semibold text-primary-800 mb-2",children:"Commercial Litigation"}),
+s.jsx("p",{className:"text-gray-600 font-sans text-sm",children:"High-stakes disputes, contract matters"})]})}),
+s.jsx(_,{direction:"up",delay:400,children:
+s.jsxs("div",{className:"p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all duration-300 hover:border-gold-500 group",children:[
+s.jsx("div",{className:"w-12 h-12 bg-primary-800 rounded-lg flex items-center justify-center mb-4 group-hover:bg-gold-500 transition-colors duration-300",children:
+s.jsx(St,{className:"w-6 h-6 text-white"})}),
+s.jsx("h3",{className:"font-serif text-lg font-semibold text-primary-800 mb-2",children:"Advisory Services"}),
+s.jsx("p",{className:"text-gray-600 font-sans text-sm",children:"Compliance, risk management, strategic consulting"})]})})]}),
+s.jsx(_,{children:
+s.jsx("div",{className:"text-center mt-12",children:
+s.jsx(oe,{to:"/services",className:"bg-primary-800 hover:bg-gold-500 text-white px-8 py-3 rounded-lg font-sans font-semibold transition-all duration-300 inline-block transform hover:scale-105",children:"View All Services"})})})]})}),
+s.jsx("section",{className:"py-16 bg-primary-800 text-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsxs("div",{className:"grid grid-cols-1 md:grid-cols-3 gap-8",children:[
+s.jsx(_,{direction:"up",delay:100,children:
+s.jsxs(oe,{to:"/attorneys",className:"block p-6 bg-white/10 rounded-lg hover:bg-white/20 transition-all duration-300 transform hover:scale-105",children:[
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-gold-500 mb-2",children:"Meet Our Team"}),
+s.jsx("p",{className:"font-sans text-gray-200",children:"Experienced attorneys dedicated to your success"})]})}),
+s.jsx(_,{direction:"up",delay:200,children:
+s.jsxs(oe,{to:"/resources",className:"block p-6 bg-white/10 rounded-lg hover:bg-white/20 transition-all duration-300 transform hover:scale-105",children:[
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-gold-500 mb-2",children:"Legal Resources"}),
+s.jsx("p",{className:"font-sans text-gray-200",children:"Insights, articles, and legal updates"})]})}),
+s.jsx(_,{direction:"up",delay:300,children:
+s.jsxs(oe,{to:"/contact",className:"block p-6 bg-white/10 rounded-lg hover:bg-white/20 transition-all duration-300 transform hover:scale-105",children:[
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-gold-500 mb-2",children:"Get In Touch"}),
+s.jsx("p",{className:"font-sans text-gray-200",children:"Ready to discuss your legal needs"})]})})]})})})]})},Fh=()=>{
+const e=[{year:"2014",title:"Foundation",description:"PG Law Office established by Adv. Pranav Gupta"},{year:"2017",title:"Supreme Court Practice",description:"Began practice before the Supreme Court of India"},{year:"2019",title:"CREDAI Partnership",description:"Became trusted advisor to top real estate groups & CREDAI"},{year:"2022",title:"Team Expansion",description:"Expanded team with specialized associates"},{year:"2025",title:"Continued Excellence",description:"100+ clients served with unwavering integrity"}];return 
+s.jsxs("div",{className:"pt-20",children:[
+s.jsx("section",{className:"py-16 bg-gradient-to-r from-primary-800 to-primary-700 text-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h1",{className:"font-serif text-4xl md:text-6xl font-bold mb-6 text-gold-500",children:"About PG Law Offices"}),
+s.jsx("p",{className:"text-xl md:text-2xl font-sans",children:"Delivering outcomes that matter — with integrity and foresight"})]})})})}),
+s.jsx("section",{className:"py-16 bg-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsxs("div",{className:"max-w-6xl mx-auto",children:[
+s.jsx(_,{children:
+s.jsxs("div",{className:"text-center mb-12",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-4",children:"Meet Our Founder"}),
+s.jsx("div",{className:"w-20 h-1 bg-gold-500 mx-auto"})]})}),
+s.jsxs("div",{className:"grid grid-cols-1 lg:grid-cols-2 gap-12 items-center",children:[
+s.jsx(_,{direction:"left",children:
+s.jsxs("div",{className:"relative",children:[
+s.jsx("img",{src:"https://res.cloudinary.com/do5mozpya/image/upload/v1757694381/1726200838491_f8mxse.jpg",alt:"Adv. Pranav Gupta",className:"w-full max-w-md mx-auto rounded-lg shadow-lg"}),
+s.jsx("div",{className:"absolute -bottom-6 -right-6 w-32 h-32 bg-gold-500/10 rounded-lg -z-10"})]})}),
+s.jsx(_,{direction:"right",children:
+s.jsxs("div",{children:[
+s.jsx("h3",{className:"font-serif text-2xl md:text-3xl font-bold text-primary-800 mb-2",children:"Adv. Pranav Gupta"}),
+s.jsx("p",{className:"text-gold-500 font-sans font-semibold mb-6",children:"Advocate & Founder of PG Law Offices"}),
+s.jsxs("div",{className:"space-y-6",children:[
+s.jsxs("div",{className:"flex items-start space-x-4",children:[
+s.jsx(xs,{className:"w-6 h-6 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("h4",{className:"font-serif font-semibold text-primary-800 mb-1",children:"Education"}),
+s.jsxs("p",{className:"text-gray-600 font-sans",children:["Symbiosis International University, BBA LLB",
+s.jsx("br",{}),"Focus: International Law and Legal Studies"]})]})]}),
+s.jsxs("div",{className:"flex items-start space-x-4",children:[
+s.jsx(St,{className:"w-6 h-6 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("h4",{className:"font-serif font-semibold text-primary-800 mb-1",children:"Experience"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"10+ years of legal practice with expertise in litigation and advisory solutions"})]})]}),
+s.jsxs("div",{className:"flex items-start space-x-4",children:[
+s.jsx(Cl,{className:"w-6 h-6 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("h4",{className:"font-serif font-semibold text-primary-800 mb-1",children:"Recognition"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"Trusted advisor to top real estate groups & CREDAI members"})]})]}),
+s.jsxs("div",{className:"flex items-start space-x-4",children:[
+s.jsx(Pl,{className:"w-6 h-6 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("h4",{className:"font-serif font-semibold text-primary-800 mb-1",children:"Approach"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"Combines deep legal expertise with strategic business acumen to deliver comprehensive solutions"})]})]})]})]})})]})]})})}),
+s.jsx("section",{className:"py-16 bg-gray-50",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-8",children:"Our Philosophy"}),
+s.jsx("blockquote",{className:"text-xl md:text-2xl text-gray-700 font-sans italic leading-relaxed mb-8",children:`"At PG Law Offices, we believe that exceptional legal service goes beyond mere representation. We are committed to understanding our clients' unique challenges and delivering strategic solutions that not only resolve immediate legal issues but also position them for long-term success. Our approach combines rigorous legal analysis with practical business insight, ensuring that every decision serves our clients' broader objectives."`}),
+s.jsx("p",{className:"text-gold-500 font-serif text-lg font-semibold",children:"— Adv. Pranav Gupta, Founder"})]})})})}),
+s.jsx("section",{className:"py-16 bg-white",children:
+s.jsxs("div",{className:"container mx-auto px-4",children:[
+s.jsx(_,{children:
+s.jsxs("div",{className:"text-center mb-12",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-4",children:"Our Journey"}),
+s.jsx("p",{className:"text-lg text-gray-600 font-sans",children:"Key milestones in our firm's evolution"})]})}),
+s.jsx("div",{className:"max-w-4xl mx-auto",children:
+s.jsx("div",{className:"space-y-8",children:e.map((t,n)=>
+s.jsx(_,{direction:"up",delay:n*100,children:
+s.jsxs("div",{className:"flex items-start space-x-8",children:[
+s.jsx("div",{className:"flex-shrink-0 w-24 text-right",children:
+s.jsx("span",{className:"inline-block bg-gold-500 text-white px-3 py-1 rounded-full font-serif font-semibold",children:t.year})}),
+s.jsx("div",{className:"flex-shrink-0 w-4 h-4 bg-primary-800 rounded-full mt-2 relative",children:n<e.length-1&&
+s.jsx("div",{className:"absolute top-4 left-1/2 transform -translate-x-1/2 w-0.5 h-16 bg-gray-300"})}),
+s.jsxs("div",{className:"flex-1 pb-8",children:[
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-primary-800 mb-2",children:t.title}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:t.description})]})]})},t.year))})})]})}),
+s.jsx("section",{className:"py-16 bg-primary-800 text-white",children:
+s.jsxs("div",{className:"container mx-auto px-4",children:[
+s.jsx(_,{children:
+s.jsxs("div",{className:"text-center mb-12",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-gold-500 mb-4",children:"Our Values"}),
+s.jsx("p",{className:"text-lg text-gray-200 font-sans",children:"The principles that guide everything we do"})]})}),
+s.jsxs("div",{className:"grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto",children:[
+s.jsx(_,{direction:"up",delay:100,children:
+s.jsxs("div",{className:"text-center p-6",children:[
+s.jsx("div",{className:"w-16 h-16 bg-gold-500/20 rounded-full flex items-center justify-center mx-auto mb-4",children:
+s.jsx(St,{className:"w-8 h-8 text-gold-500"})}),
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-gold-500 mb-3",children:"Integrity"}),
+s.jsx("p",{className:"text-gray-200 font-sans",children:"We uphold the highest ethical standards in all our professional dealings, ensuring transparency and honesty in every client relationship."})]})}),
+s.jsx(_,{direction:"up",delay:200,children:
+s.jsxs("div",{className:"text-center p-6",children:[
+s.jsx("div",{className:"w-16 h-16 bg-gold-500/20 rounded-full flex items-center justify-center mx-auto mb-4",children:
+s.jsx(Cl,{className:"w-8 h-8 text-gold-500"})}),
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-gold-500 mb-3",children:"Excellence"}),
+s.jsx("p",{className:"text-gray-200 font-sans",children:"We strive for excellence in every aspect of our practice, from legal research to client service, ensuring superior outcomes."})]})}),
+s.jsx(_,{direction:"up",delay:300,children:
+s.jsxs("div",{className:"text-center p-6",children:[
+s.jsx("div",{className:"w-16 h-16 bg-gold-500/20 rounded-full flex items-center justify-center mx-auto mb-4",children:
+s.jsx(Pl,{className:"w-8 h-8 text-gold-500"})}),
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-gold-500 mb-3",children:"Partnership"}),
+s.jsx("p",{className:"text-gray-200 font-sans",children:"We view our clients as partners, working collaboratively to understand their unique needs and deliver tailored legal solutions."})]})})]})]})})]})},bh=()=>{
+const e=[{name:"Pranav Gupta",title:"Advocate & Founder",photo:"https://res.cloudinary.com/do5mozpya/image/upload/v1757694381/1726200838491_f8mxse.jpg",education:"Symbiosis International University, BBA LLB",specialization:"International Law and Legal Studies",description:"With over 10 years of experience, Pranav Gupta has established himself as a trusted advisor in complex legal matters. His expertise spans insolvency, real estate litigation, and commercial disputes, with a particular focus on cases before NCLT, NCLAT, and the Supreme Court."},{name:"Unnati Chauhan",title:"Associate",photo:"https://res.cloudinary.com/do5mozpya/image/upload/v1757693816/unnati_ltubq7.jpg",education:"The ICFAI University, BBA LLB (H)",specialization:"Arbitration & Litigation",description:"Unnati brings specialized expertise in arbitration and litigation matters. Her meticulous approach to legal research and case preparation has contributed significantly to the firm's success in complex commercial disputes."},{name:"Sanchita Jain",title:"Associate",photo:"https://res.cloudinary.com/do5mozpya/image/upload/v1757693813/sanjita_dnlxts.jpg",education:"Amity University, B.Com LLB (H)",specialization:"Corporate Litigation",description:"As a promising associate, Sanchita demonstrates exceptional dedication to corporate litigation and legal research. Her fresh perspective and attention to detail make her an invaluable member of our team."}];return 
+s.jsxs("div",{className:"pt-20",children:[
+s.jsx("section",{className:"py-16 bg-gradient-to-r from-primary-800 to-primary-700 text-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h1",{className:"font-serif text-4xl md:text-6xl font-bold mb-6 text-gold-500",children:"Legal Team"}),
+s.jsx("p",{className:"text-xl md:text-2xl font-sans",children:"Experienced professionals dedicated to your success"})]})})})}),
+s.jsx("section",{className:"py-16 bg-white",children:
+s.jsxs("div",{className:"container mx-auto px-4",children:[
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center mb-16",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-6",children:"Excellence Through Collaboration"}),
+s.jsx("p",{className:"text-lg text-gray-600 font-sans leading-relaxed",children:"Our team combines diverse expertise and shared commitment to delivering exceptional legal services. Each member brings unique skills and perspectives, ensuring comprehensive coverage of our clients' legal needs across all practice areas."})]})}),
+s.jsx("div",{className:"space-y-16",children:e.map((t,n)=>
+s.jsx(_,{direction:n%2===0?"left":"right",children:
+s.jsxs("div",{className:`grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${n%2===1?"lg:flex-row-reverse":""}`,children:[
+s.jsx("div",{className:n%2===1?"lg:order-2":"",children:
+s.jsxs("div",{className:"relative",children:[
+s.jsx("img",{src:t.photo,alt:t.name,className:"w-full max-w-md mx-auto rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300"}),
+s.jsx("div",{className:"absolute -bottom-6 -right-6 w-32 h-32 bg-gold-500/10 rounded-lg -z-10"})]})}),
+s.jsxs("div",{className:n%2===1?"lg:order-1":"",children:[
+s.jsx("h3",{className:"font-serif text-2xl md:text-3xl font-bold text-primary-800 mb-2",children:t.name}),
+s.jsx("p",{className:"text-gold-500 font-sans font-semibold mb-6 text-lg",children:t.title}),
+s.jsxs("div",{className:"space-y-4 mb-6",children:[
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(xs,{className:"w-5 h-5 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("h4",{className:"font-serif font-semibold text-primary-800 mb-1",children:"Education"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:t.education})]})]}),
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(St,{className:"w-5 h-5 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("h4",{className:"font-serif font-semibold text-primary-800 mb-1",children:"Specialization"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:t.specialization})]})]})]}),
+s.jsx("p",{className:"text-gray-700 font-sans leading-relaxed",children:t.description})]})]})},t.name))})]})}),
+s.jsx("section",{className:"py-16 bg-gray-50",children:
+s.jsxs("div",{className:"container mx-auto px-4",children:[
+s.jsx(_,{children:
+s.jsxs("div",{className:"text-center mb-12",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-4",children:"Our Collective Strengths"}),
+s.jsx("p",{className:"text-lg text-gray-600 font-sans",children:"What sets our team apart"})]})}),
+s.jsxs("div",{className:"grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto",children:[
+s.jsx(_,{direction:"up",delay:100,children:
+s.jsxs("div",{className:"bg-white p-8 rounded-lg shadow-lg text-center hover:shadow-xl transition-shadow duration-300",children:[
+s.jsx("div",{className:"w-16 h-16 bg-primary-800 rounded-full flex items-center justify-center mx-auto mb-4",children:
+s.jsx(St,{className:"w-8 h-8 text-white"})}),
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-primary-800 mb-3",children:"Diverse Expertise"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"Our team covers all major practice areas with specialized knowledge and complementary skills."})]})}),
+s.jsx(_,{direction:"up",delay:200,children:
+s.jsxs("div",{className:"bg-white p-8 rounded-lg shadow-lg text-center hover:shadow-xl transition-shadow duration-300",children:[
+s.jsx("div",{className:"w-16 h-16 bg-primary-800 rounded-full flex items-center justify-center mx-auto mb-4",children:
+s.jsx(Cl,{className:"w-8 h-8 text-white"})}),
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-primary-800 mb-3",children:"Proven Track Record"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"Successful representation in high-profile cases across various courts and tribunals."})]})}),
+s.jsx(_,{direction:"up",delay:300,children:
+s.jsxs("div",{className:"bg-white p-8 rounded-lg shadow-lg text-center hover:shadow-xl transition-shadow duration-300",children:[
+s.jsx("div",{className:"w-16 h-16 bg-primary-800 rounded-full flex items-center justify-center mx-auto mb-4",children:
+s.jsx(xs,{className:"w-8 h-8 text-white"})}),
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-primary-800 mb-3",children:"Continuous Learning"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"We stay current with evolving legal landscapes and emerging practice areas."})]})})]})]})}),
+s.jsx("section",{className:"py-16 bg-primary-800 text-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-gold-500 mb-6",children:"Ready to Learn More About Our Team?"}),
+s.jsx("p",{className:"text-xl mb-8 font-sans text-gray-200",children:"Our team brings together diverse expertise across practice areas"}),
+s.jsx("a",{href:"/contact",className:"bg-gold-500 hover:bg-gold-600 text-white px-8 py-4 rounded-lg text-lg font-sans font-semibold transition-all duration-300 inline-block transform hover:scale-105",children:"Learn More"})]})})})})]})},$h=()=>{
+const e=[{icon:
+s.jsx(vo,{className:"w-8 h-8 text-white"}),title:"Insolvency & Bankruptcy Code (IBC)",description:"Comprehensive expertise in corporate insolvency resolution processes and debt restructuring.",details:["Corporate Insolvency Resolution Process (CIRP)","Debt restructuring and rehabilitation","NCLT and NCLAT matters","Creditor rights protection","Resolution plan formulation","Liquidation proceedings"]},{icon:
+s.jsx(Gn,{className:"w-8 h-8 text-white"}),title:"Real Estate Litigation",description:"Specialized representation in real estate disputes and regulatory compliance.",details:["RERA dispute resolution","Developer-buyer conflicts","Project delay matters","Refund and compensation claims","Regulatory compliance guidance","Construction contract disputes"]},{icon:
+s.jsx(fd,{className:"w-8 h-8 text-white"}),title:"Commercial Litigation",description:"Strategic litigation services for complex commercial disputes and contractual matters.",details:["High-stakes commercial disputes","Contract breach matters","White-collar crime defense","Partnership and corporate disputes","Intellectual property litigation","Employment and labor disputes"]},{icon:
+s.jsx(St,{className:"w-8 h-8 text-white"}),title:"Advisory Services",description:"Proactive legal consulting to help clients navigate complex regulatory environments.",details:["Regulatory compliance consulting","Risk assessment and management","Strategic legal planning","Corporate governance advisory","Merger and acquisition support","Due diligence services"]}],t=[{icon:
+s.jsx(Pl,{className:"w-6 h-6 text-gold-500"}),title:"Arbitration & Mediation",description:"Alternative dispute resolution services for efficient conflict resolution"},{icon:
+s.jsx(zh,{className:"w-6 h-6 text-gold-500"}),title:"Corporate Law",description:"Comprehensive corporate legal services and compliance support"},{icon:
+s.jsx(Nh,{className:"w-6 h-6 text-gold-500"}),title:"Tax & Financial Law",description:"Tax planning, compliance, and financial regulatory matters"},{icon:
+s.jsx(jh,{className:"w-6 h-6 text-gold-500"}),title:"Legal Research & Documentation",description:"Comprehensive legal research and document preparation services"}];return 
+s.jsxs("div",{className:"pt-20",children:[
+s.jsx("section",{className:"py-16 bg-gradient-to-r from-primary-800 to-primary-700 text-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h1",{className:"font-serif text-4xl md:text-6xl font-bold mb-6 text-gold-500",children:"Our Services"}),
+s.jsx("p",{className:"text-xl md:text-2xl font-sans",children:"Comprehensive legal solutions tailored to your needs"})]})})})}),
+s.jsx("section",{className:"py-16 bg-white",children:
+s.jsxs("div",{className:"container mx-auto px-4",children:[
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center mb-16",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-6",children:"Core Practice Areas"}),
+s.jsx("p",{className:"text-lg text-gray-600 font-sans leading-relaxed",children:"Our firm specializes in four key areas where we have developed deep expertise and established a track record of successful outcomes for our clients."})]})}),
+s.jsx("div",{className:"space-y-16",children:e.map((n,r)=>
+s.jsx(_,{direction:r%2===0?"left":"right",children:
+s.jsxs("div",{className:`grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${r%2===1?"lg:flex-row-reverse":""}`,children:[
+s.jsx("div",{className:r%2===1?"lg:order-2":"",children:
+s.jsxs("div",{className:"bg-gradient-to-br from-primary-800 to-primary-700 p-8 rounded-lg text-white",children:[
+s.jsx("div",{className:"w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mb-6",children:n.icon}),
+s.jsx("h3",{className:"font-serif text-2xl font-bold text-gold-500 mb-4",children:n.title}),
+s.jsx("p",{className:"text-gray-200 font-sans leading-relaxed",children:n.description})]})}),
+s.jsx("div",{className:r%2===1?"lg:order-1":"",children:
+s.jsx("ul",{className:"space-y-3",children:n.details.map((l,i)=>
+s.jsxs("li",{className:"flex items-start space-x-3",children:[
+s.jsx("div",{className:"w-2 h-2 bg-gold-500 rounded-full mt-2 flex-shrink-0"}),
+s.jsx("span",{className:"text-gray-700 font-sans",children:l})]},i))})})]})},n.title))})]})}),
+s.jsx("section",{className:"py-16 bg-gray-50",children:
+s.jsxs("div",{className:"container mx-auto px-4",children:[
+s.jsx(_,{children:
+s.jsxs("div",{className:"text-center mb-12",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-4",children:"Additional Services"}),
+s.jsx("p",{className:"text-lg text-gray-600 font-sans",children:"Extending our expertise to meet diverse legal needs"})]})}),
+s.jsx("div",{className:"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6",children:t.map((n,r)=>
+s.jsx(_,{direction:"up",delay:r*100,children:
+s.jsxs("div",{className:"bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105",children:[
+s.jsx("div",{className:"w-12 h-12 bg-gold-500/10 rounded-lg flex items-center justify-center mb-4",children:n.icon}),
+s.jsx("h3",{className:"font-serif text-lg font-semibold text-primary-800 mb-2",children:n.title}),
+s.jsx("p",{className:"text-gray-600 font-sans text-sm",children:n.description})]})},n.title))})]})}),
+s.jsx("section",{className:"py-16 bg-white",children:
+s.jsxs("div",{className:"container mx-auto px-4",children:[
+s.jsx(_,{children:
+s.jsxs("div",{className:"text-center mb-12",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-4",children:"Our Approach"}),
+s.jsx("p",{className:"text-lg text-gray-600 font-sans",children:"A systematic approach to delivering exceptional legal services"})]})}),
+s.jsx("div",{className:"grid grid-cols-1 md:grid-cols-4 gap-8",children:[{step:"01",title:"Consultation",description:"Initial assessment of your legal needs and objectives"},{step:"02",title:"Strategy",description:"Development of tailored legal strategy and action plan"},{step:"03",title:"Execution",description:"Skilled implementation with regular progress updates"},{step:"04",title:"Resolution",description:"Successful outcome achievement and ongoing support"}].map((n,r)=>
+s.jsx(_,{direction:"up",delay:r*100,children:
+s.jsxs("div",{className:"text-center",children:[
+s.jsx("div",{className:"w-16 h-16 bg-primary-800 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-serif text-lg font-bold",children:n.step}),
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-primary-800 mb-3",children:n.title}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:n.description})]})},n.step))})]})}),
+s.jsx("section",{className:"py-16 bg-primary-800 text-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-gold-500 mb-6",children:"Dedicated to Excellence in Law"}),
+s.jsx("p",{className:"text-xl mb-8 font-sans text-gray-200",children:"You may connect with us to know more"}),
+s.jsx("a",{href:"/contact",className:"bg-gold-500 hover:bg-gold-600 text-white px-8 py-4 rounded-lg text-lg font-sans font-semibold transition-all duration-300 inline-block transform hover:scale-105",children:"Get Started"})]})})})})]})},yo=e=>e?e.replace(/[<>]/g,"").replace(/javascript:/gi,"").replace(/on\w+=/gi,"").replace(/script/gi,"").replace(/['"]/g,"").trim():"",Uh=e=>e?e.toLowerCase().replace(/[<>'"]/g,"").replace(/javascript:/gi,"").trim():"",Bh=e=>{
+const t=[],n=yo(e);return n?n.length<2?t.push("Name must be at least 2 characters long"):n.length>100?t.push("Name must be less than 100 characters"):/^[a-zA-Z\s.-]+$/.test(n)||t.push("Name contains invalid characters"):t.push("Name is required"),{isValid:t.length===0,errors:t,sanitizedValue:n}},hd=e=>{
+const t=[],n=Uh(e);return n?n.length>254?t.push("Email is too long"):/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(n)||t.push("Please enter a valid email address"):t.push("Email is required"),{isValid:t.length===0,errors:t,sanitizedValue:n}},Vh=e=>{
+const t=[],n=yo(e);return n?n.length<10?t.push("Message must be at least 10 characters long"):n.length>2e3&&t.push("Message must be less than 2000 characters"):t.push("Message is required"),{isValid:t.length===0,errors:t,sanitizedValue:n}},Hh=e=>{
+const t=[],n=yo(e);return n?n.length<3?t.push("Subject must be at least 3 characters long"):n.length>200&&t.push("Subject must be less than 200 characters"):t.push("Subject is required"),{isValid:t.length===0,errors:t,sanitizedValue:n}};class Wh{constructor(){this.attempts=new Map,this.maxAttempts=5,this.windowMs=15*60*1e3}isAllowed(t){
+const n=Date.now(),l=(this.attempts.get(t)||[]).filter(i=>n-i<this.windowMs);return l.length>=this.maxAttempts?!1:(l.push(n),this.attempts.set(t,l),!0)}}
+const Qh=new Wh,Gh=()=>{const[e,t]=v.useState(""),[n,r]=v.useState("All"),[l,i]=v.useState(""),[o,a]=v.useState("idle"),[u,c]=v.useState(""),p=["All","Insolvency","Real Estate","Commercial Law","Legal Updates"],h=[{id:1,title:"Recent Amendments to the Insolvency and Bankruptcy Code: What Businesses Need to Know",excerpt:"An in-depth analysis of the latest amendments to the IBC and their implications for corporate debtors, creditors, and resolution professionals.",category:"Insolvency",date:"2025-01-15",author:"Adv. Pranav Gupta",readTime:"8 min read",image:"https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"},{id:2,title:"RERA Compliance: A Complete Guide for Real Estate Developers",excerpt:"Essential requirements under RERA for real estate developers, including registration processes, disclosure obligations, and penalty structures.",category:"Real Estate",date:"2025-01-10",author:"Unnati Chauhan",readTime:"6 min read",image:"https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"},{id:3,title:"Supreme Court Ruling on Commercial Arbitration: Key Takeaways",excerpt:"Analysis of recent Supreme Court judgments on commercial arbitration and their impact on dispute resolution practices.",category:"Commercial Law",date:"2025-01-05",author:"Adv. Pranav Gupta",readTime:"10 min read",image:"https://images.unsplash.com/photo-1589578527966-fdac0f44566c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"},{id:4,title:"Corporate Insolvency Resolution Process: A Step-by-Step Guide",excerpt:"Comprehensive overview of the CIRP under the Insolvency and Bankruptcy Code, from initiation to resolution.",category:"Insolvency",date:"2024-12-28",author:"Sanchita Jain",readTime:"12 min read",image:"https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"},{id:5,title:"Emerging Trends in Real Estate Litigation",excerpt:"Current trends and challenges in real estate litigation, including digital documentation and virtual hearings.",category:"Real Estate",date:"2024-12-20",author:"Unnati Chauhan",readTime:"7 min read",image:"https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"},{id:6,title:"Legal Technology: Transforming Law Practice in India",excerpt:"How technology is reshaping legal practice in India, from e-filing to AI-assisted legal research.",category:"Legal Updates",date:"2024-12-15",author:"Adv. Pranav Gupta",readTime:"9 min read",image:"https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}].filter(x=>{
+const k=x.title.toLowerCase().includes(e.toLowerCase())||x.excerpt.toLowerCase().includes(e.toLowerCase()),f=n==="All"||x.category===n;return k&&f}),y=x=>{switch(x){case"Insolvency":return 
+s.jsx(vo,{className:"w-5 h-5"});case"Real Estate":return 
+s.jsx(Gn,{className:"w-5 h-5"});case"Commercial Law":return 
+s.jsx(St,{className:"w-5 h-5"});default:return 
+s.jsx(Gn,{className:"w-5 h-5"})}},w=async x=>{if(x.preventDefault(),o==="submitting")return;
+const k=hd(l);if(!k.isValid){c(k.errors[0]),pt("validation_error",{field:"newsletter_email",errors:k.errors});return}c(""),a("submitting");try{await new Promise(f=>setTimeout(f,1e3)),a("success"),i(""),pt("form_submission",{type:"newsletter",success:!0}),setTimeout(()=>a("idle"),3e3)}catch{a("error"),c("Failed to subscribe. Please try again."),pt("form_submission",{type:"newsletter",success:!1}),setTimeout(()=>a("idle"),3e3)}};return 
+s.jsxs("div",{className:"pt-20",children:[
+s.jsx("section",{className:"py-16 bg-gradient-to-r from-primary-800 to-primary-700 text-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h1",{className:"font-serif text-4xl md:text-6xl font-bold mb-6 text-gold-500",children:"Legal Resources"}),
+s.jsx("p",{className:"text-xl md:text-2xl font-sans",children:"Insights, articles, and updates from our legal experts"})]})})})}),
+s.jsx("section",{className:"py-12 bg-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto",children:[
+s.jsxs("div",{className:"flex flex-col md:flex-row gap-4 mb-8",children:[
+s.jsxs("div",{className:"flex-1 relative",children:[
+s.jsx(_h,{className:"absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5"}),
+s.jsx("input",{type:"text",placeholder:"Search articles, insights, and legal updates...",value:e,onChange:x=>t(x.target.value),className:"w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold-500 focus:border-transparent font-sans"})]}),
+s.jsxs("div",{className:"relative",children:[
+s.jsx(Ch,{className:"absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5"}),
+s.jsx("select",{value:n,onChange:x=>r(x.target.value),className:"pl-10 pr-8 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold-500 focus:border-transparent font-sans appearance-none bg-white",children:p.map(x=>
+s.jsx("option",{value:x,children:x},x))})]})]}),
+s.jsx("div",{className:"flex flex-wrap gap-2 mb-8",children:p.map(x=>
+s.jsx("button",{onClick:()=>r(x),className:`px-4 py-2 rounded-full font-sans text-sm transition-colors duration-300 ${n===x?"bg-gold-500 text-white":"bg-gray-100 text-gray-600 hover:bg-gray-200"}`,children:x},x))})]})})})}),
+s.jsx("section",{className:"py-8 bg-gray-50",children:
+s.jsxs("div",{className:"container mx-auto px-4",children:[
+s.jsx("div",{className:"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8",children:h.map((x,k)=>
+s.jsx(_,{direction:"up",delay:k*100,children:
+s.jsxs("article",{className:"bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:scale-105",children:[
+s.jsxs("div",{className:"relative",children:[
+s.jsx("img",{src:x.image,alt:x.title,className:"w-full h-48 object-cover"}),
+s.jsx("div",{className:"absolute top-4 left-4",children:
+s.jsxs("span",{className:"bg-gold-500 text-white px-3 py-1 rounded-full text-xs font-sans font-semibold flex items-center space-x-1",children:[y(x.category),
+s.jsx("span",{children:x.category})]})})]}),
+s.jsxs("div",{className:"p-6",children:[
+s.jsx("h3",{className:"font-serif text-lg font-semibold text-primary-800 mb-3 line-clamp-2",children:x.title}),
+s.jsx("p",{className:"text-gray-600 font-sans text-sm mb-4 line-clamp-3",children:x.excerpt}),
+s.jsxs("div",{className:"flex items-center justify-between text-sm text-gray-500 font-sans mb-4",children:[
+s.jsxs("div",{className:"flex items-center space-x-4",children:[
+s.jsxs("div",{className:"flex items-center space-x-1",children:[
+s.jsx(Th,{className:"w-4 h-4"}),
+s.jsx("span",{children:x.author})]}),
+s.jsxs("div",{className:"flex items-center space-x-1",children:[
+s.jsx(kh,{className:"w-4 h-4"}),
+s.jsx("span",{children:new Date(x.date).toLocaleDateString()})]})]}),
+s.jsx("span",{className:"text-gold-500",children:x.readTime})]}),
+s.jsxs("button",{className:"text-gold-500 font-sans font-semibold hover:text-gold-600 transition-colors duration-300 flex items-center space-x-1 group",children:[
+s.jsx("span",{children:"Read More"}),
+s.jsx(wh,{className:"w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300"})]})]})]})},x.id))}),h.length===0&&
+s.jsx(_,{children:
+s.jsxs("div",{className:"text-center py-16",children:[
+s.jsx(Gn,{className:"w-16 h-16 text-gray-400 mx-auto mb-4"}),
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-gray-600 mb-2",children:"No articles found"}),
+s.jsx("p",{className:"text-gray-500 font-sans",children:"Try adjusting your search terms or category filter"})]})})]})}),
+s.jsx("section",{className:"py-16 bg-primary-800 text-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-gold-500 mb-6",children:"Stay Updated"}),
+s.jsx("p",{className:"text-xl mb-8 font-sans text-gray-200",children:"Subscribe to our newsletter for the latest legal insights and updates"}),o==="success"?
+s.jsx("div",{className:"bg-green-100 text-green-800 px-6 py-3 rounded-lg max-w-md mx-auto",children:"Successfully subscribed to our newsletter!"}):
+s.jsxs("form",{onSubmit:w,className:"max-w-md mx-auto",children:[
+s.jsxs("div",{className:"flex flex-col sm:flex-row gap-4",children:[
+s.jsx("input",{type:"email",value:l,onChange:x=>i(x.target.value),placeholder:"Enter your email address",required:!0,className:"flex-1 px-4 py-3 rounded-lg text-gray-900 font-sans focus:ring-2 focus:ring-gold-500 focus:outline-none"}),
+s.jsx("button",{type:"submit",disabled:o==="submitting",className:"bg-gold-500 hover:bg-gold-600 disabled:bg-gray-400 disabled:cursor-not-allowed text-white px-6 py-3 rounded-lg font-sans font-semibold transition-colors duration-300",children:o==="submitting"?"Subscribing...":"Subscribe"})]}),u&&
+s.jsx("p",{className:"text-red-300 text-sm mt-2 text-center",children:u})]})]})})})})]})},Kh=({onSubmit:e,children:t,className:n=""})=>{const[r,l]=v.useState(!1),[i,o]=v.useState({}),[a,u]=v.useState(!1),c=async p=>{if(p.preventDefault(),r)return;
+const g=new FormData(p.currentTarget),h=Object.fromEntries(g.entries()),y=`${navigator.userAgent}-${Date.now()}`;if(!Qh.isAllowed(y)){u(!0),pt("rate_limit_exceeded",{clientId:y});return}
+const w={name:h.name?Bh(h.name):{isValid:!0,errors:[]},email:h.email?hd(h.email):{isValid:!0,errors:[]},subject:h.subject?Hh(h.subject):{isValid:!0,errors:[]},message:h.message?Vh(h.message):{isValid:!0,errors:[]}},x={};let k=!1;if(Object.entries(w).forEach(([f,d])=>{d.isValid||(x[f]=d.errors,k=!0)}),k){o(x),pt("validation_error",{errors:x});return}o({}),l(!0);try{
+const f={name:w.name.sanitizedValue,email:w.email.sanitizedValue,subject:w.subject.sanitizedValue,message:w.message.sanitizedValue};await e(f),pt("form_submission",{success:!0,fields:Object.keys(f)}),p.target.reset()}catch(f){console.error("Form submission error:",f),o({general:["An error occurred. Please try again later."]}),pt("form_submission",{success:!1,error:"Submission failed"})}finally{l(!1)}};return a?
+s.jsxs("div",{className:"bg-red-50 border border-red-200 rounded-lg p-6 text-center",children:[
+s.jsx("h3",{className:"text-red-800 font-semibold mb-2",children:"Too Many Attempts"}),
+s.jsx("p",{className:"text-red-600",children:"Please wait a few minutes before trying again."})]}):
+s.jsxs("form",{onSubmit:c,className:n,noValidate:!0,children:[i.general&&
+s.jsx("div",{className:"bg-red-50 border border-red-200 rounded-lg p-4 mb-6",children:i.general.map((p,g)=>
+s.jsx("p",{className:"text-red-600 text-sm",children:p},g))}),So.Children.map(t,p=>{if(So.isValidElement(p)){
+const g=p.props.name,h=i[g];return 
+s.jsxs("div",{children:[p,h&&
+s.jsx("div",{className:"mt-1",children:h.map((y,w)=>
+s.jsx("p",{className:"text-red-600 text-sm",children:y},w))})]})}return p}),
+s.jsx("button",{type:"submit",disabled:r,className:"w-full bg-primary-800 hover:bg-gold-500 disabled:bg-gray-400 disabled:cursor-not-allowed text-white px-6 py-4 rounded-lg font-sans font-semibold transition-all duration-300 flex items-center justify-center space-x-2",children:r?"Submitting...":"Submit"})]})},Yh=()=>{
+const e=async t=>{await new Promise(n=>setTimeout(n,1e3)),console.log("Secure form submitted:",t)};return 
+s.jsxs("div",{className:"pt-20",children:[
+s.jsx("section",{className:"py-16 bg-gradient-to-r from-primary-800 to-primary-700 text-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h1",{className:"font-serif text-4xl md:text-6xl font-bold mb-6 text-gold-500",children:"Contact Us"}),
+s.jsx("p",{className:"text-xl md:text-2xl font-sans",children:"Ready to discuss your legal needs with our experienced team"})]})})})}),
+s.jsx("section",{className:"py-16 bg-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsxs("div",{className:"grid grid-cols-1 lg:grid-cols-2 gap-12",children:[
+s.jsx(_,{direction:"left",children:
+s.jsxs("div",{children:[
+s.jsx("h2",{className:"font-serif text-3xl font-bold text-primary-800 mb-8",children:"Get In Touch"}),
+s.jsx("p",{className:"text-lg text-gray-600 font-sans mb-8 leading-relaxed",children:"We're here to help you navigate your legal challenges. Contact us today for a confidential consultation with our experienced legal team."}),
+s.jsxs("div",{className:"space-y-6",children:[
+s.jsxs("div",{className:"bg-gray-50 p-6 rounded-lg",children:[
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-primary-800 mb-4",children:"Primary Contact"}),
+s.jsxs("div",{className:"space-y-4",children:[
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(md,{className:"w-5 h-5 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("p",{className:"font-sans font-semibold text-primary-800",children:"Mobile"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"+91 9958123005"})]})]}),
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(pd,{className:"w-5 h-5 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("p",{className:"font-sans font-semibold text-primary-800",children:"Email"}),
+s.jsx("p",{className:"text-gray-600 font-sans",children:"pranav@pglawoffice.co.in"})]})]})]})]}),
+s.jsxs("div",{children:[
+s.jsx("h3",{className:"font-serif text-xl font-semibold text-primary-800 mb-4",children:"Office Locations"}),
+s.jsxs("div",{className:"space-y-4",children:[
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(el,{className:"w-5 h-5 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("p",{className:"font-sans font-semibold text-primary-800",children:"Main Office"}),
+s.jsxs("p",{className:"text-gray-600 font-sans",children:["608, ICONIC Tower By Corenthum",
+s.jsx("br",{}),"Sector 62, NOIDA, U.P.-201301"]})]})]}),
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(el,{className:"w-5 h-5 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("p",{className:"font-sans font-semibold text-primary-800",children:"Supreme Court Chamber"}),
+s.jsxs("p",{className:"text-gray-600 font-sans",children:["19, Supreme Court Building",
+s.jsx("br",{}),"New Delhi-110001"]})]})]}),
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(el,{className:"w-5 h-5 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("p",{className:"font-sans font-semibold text-primary-800",children:"Associate Office"}),
+s.jsxs("p",{className:"text-gray-600 font-sans",children:["11 & 11A, Golflink Apartment",
+s.jsx("br",{}),"Maharshi Raman Marg, New Delhi-110003"]}),
+s.jsx("a",{href:"https://maps.app.goo.gl/rZWCnbBbo8aAAvSN7",target:"_blank",rel:"noopener noreferrer",className:"text-gold-500 hover:text-gold-600 font-sans text-sm mt-1 inline-block",children:"View on Maps →"})]})]})]})]}),
+s.jsxs("div",{className:"flex items-start space-x-3",children:[
+s.jsx(Eh,{className:"w-5 h-5 text-gold-500 mt-1 flex-shrink-0"}),
+s.jsxs("div",{children:[
+s.jsx("p",{className:"font-sans font-semibold text-primary-800",children:"Business Hours"}),
+s.jsxs("p",{className:"text-gray-600 font-sans",children:["Monday - Friday: 9:00 AM - 6:00 PM",
+s.jsx("br",{}),"Saturday: 10:00 AM - 2:00 PM"]})]})]})]})]})}),
+s.jsx(_,{direction:"right",children:
+s.jsxs("div",{className:"bg-gray-50 p-8 rounded-lg",children:[
+s.jsx("h3",{className:"font-serif text-2xl font-bold text-primary-800 mb-6",children:"Send Us a Message"}),
+s.jsxs(Kh,{onSubmit:e,className:"space-y-6",children:[
+s.jsxs("div",{children:[
+s.jsx("label",{htmlFor:"name",className:"block font-sans font-semibold text-primary-800 mb-2",children:"Name *"}),
+s.jsx("input",{type:"text",id:"name",name:"name",required:!0,className:"w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold-500 focus:border-transparent font-sans transition-all duration-300"})]}),
+s.jsxs("div",{children:[
+s.jsx("label",{htmlFor:"email",className:"block font-sans font-semibold text-primary-800 mb-2",children:"Email *"}),
+s.jsx("input",{type:"email",id:"email",name:"email",required:!0,className:"w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold-500 focus:border-transparent font-sans transition-all duration-300"})]}),
+s.jsxs("div",{children:[
+s.jsx("label",{htmlFor:"subject",className:"block font-sans font-semibold text-primary-800 mb-2",children:"Subject *"}),
+s.jsxs("select",{id:"subject",name:"subject",required:!0,className:"w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold-500 focus:border-transparent font-sans transition-all duration-300",children:[
+s.jsx("option",{value:"",children:"Select a subject"}),
+s.jsx("option",{value:"insolvency",children:"Insolvency & Bankruptcy"}),
+s.jsx("option",{value:"real-estate",children:"Real Estate Litigation"}),
+s.jsx("option",{value:"commercial",children:"Commercial Litigation"}),
+s.jsx("option",{value:"advisory",children:"Advisory Services"}),
+s.jsx("option",{value:"other",children:"Other Legal Matter"})]})]}),
+s.jsxs("div",{children:[
+s.jsx("label",{htmlFor:"message",className:"block font-sans font-semibold text-primary-800 mb-2",children:"Message *"}),
+s.jsx("textarea",{id:"message",name:"message",required:!0,rows:6,className:"w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold-500 focus:border-transparent font-sans transition-all duration-300 resize-none",placeholder:"Please describe your legal matter in detail..."})]})]}),
+s.jsx("p",{className:"text-sm text-gray-500 font-sans mt-4 text-center",children:"We typically respond within 24 hours during business days."})]})})]})})}),
+s.jsx("section",{className:"py-16 bg-gray-50",children:
+s.jsxs("div",{className:"container mx-auto px-4",children:[
+s.jsx(_,{children:
+s.jsxs("div",{className:"text-center mb-12",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-primary-800 mb-4",children:"Our Main Office"}),
+s.jsx("p",{className:"text-lg text-gray-600 font-sans",children:"Located in the heart of NOIDA's business district"})]})}),
+s.jsx(_,{children:
+s.jsx("div",{className:"bg-white p-2 rounded-lg shadow-lg",children:
+s.jsx("iframe",{src:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.4441234567!2d77.3662!3d28.6139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5456f3b5c2f%3A0x1234567890abcdef!2sSector%2062%2C%20Noida%2C%20Uttar%20Pradesh%20201301!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin",width:"100%",height:"400",className:"rounded-lg",style:{border:0},allowFullScreen:!0,loading:"lazy",referrerPolicy:"no-referrer-when-downgrade"})})})]})}),
+s.jsx("section",{className:"py-16 bg-primary-800 text-white",children:
+s.jsx("div",{className:"container mx-auto px-4",children:
+s.jsx(_,{children:
+s.jsxs("div",{className:"max-w-4xl mx-auto text-center",children:[
+s.jsx("h2",{className:"font-serif text-3xl md:text-4xl font-bold text-gold-500 mb-6",children:"Office Contact Information"}),
+s.jsx("p",{className:"text-xl mb-8 font-sans text-gray-200",children:"Our office contact details are provided for reference"}),
+s.jsx("a",{href:"tel:+919958123005",className:"bg-gold-500 hover:bg-gold-600 text-white px-8 py-4 rounded-lg text-lg font-sans font-semibold transition-all duration-300 inline-block transform hover:scale-105",children:"Call Now: +91 9958123005"})]})})})})]})},Xh=()=>{const{pathname:e}=it();return v.useEffect(()=>{window.scrollTo(0,0)},[e]),null};function Zh(){const[e,t]=v.useState(!0),[n,r]=v.useState(!1);v.useEffect(()=>{
+const i=setTimeout(()=>{t(!1),r(!0)},3e3);return()=>clearTimeout(i)},[]);
+const l=()=>{r(!1)};return e?
+s.jsx(xh,{}):n?
+s.jsx(Ih,{onAccept:l}):
+s.jsx(gh,{children:
+s.jsxs(lh,{children:[
+s.jsx(Xh,{}),
+s.jsxs("div",{className:"min-h-screen bg-gray-50",children:[
+s.jsx(Oh,{}),
+s.jsx("main",{children:
+s.jsxs(Om,{children:[
+s.jsx(Tt,{path:"/",element:
+s.jsx(Ah,{})}),
+s.jsx(Tt,{path:"/about",element:
+s.jsx(Fh,{})}),
+s.jsx(Tt,{path:"/attorneys",element:
+s.jsx(bh,{})}),
+s.jsx(Tt,{path:"/services",element:
+s.jsx($h,{})}),
+s.jsx(Tt,{path:"/resources",element:
+s.jsx(Gh,{})}),
+s.jsx(Tt,{path:"/contact",element:
+s.jsx(Yh,{})})]})}),
+s.jsx(Dh,{})]})]})})}Yc(document.getElementById("root")).render(
+s.jsx(v.StrictMode,{children:
+s.jsx(Zh,{})}));
+

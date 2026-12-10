@@ -1,0 +1,5 @@
+import Image from "next/image";
+
+export default function PageHero({ eyebrow, title, subtitle, image }: { eyebrow: string; title: string; subtitle: string; image: string }) {
+  return <section className="relative isolate flex min-h-[46vh] items-end overflow-hidden bg-brand-primary-dark pt-28 text-white sm:min-h-[52vh]"><Image src={image} alt="" fill priority sizes="100vw" className="object-cover object-center"/><div className="absolute inset-0 bg-gradient-to-r from-brand-primary-dark/92 via-brand-primary-dark/70 to-brand-primary-dark/35"/><div className="ambient-breathe pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-brand-accent/15 blur-[100px]"/><div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-12 sm:px-10 sm:pb-16"><p className="mb-4 text-[10px] font-bold uppercase tracking-[.25em] text-brand-accent">{eyebrow}</p><h1 className="max-w-4xl font-serif text-5xl leading-[.98] tracking-tight sm:text-7xl">{title}</h1><p className="mt-5 max-w-xl text-sm leading-7 text-white/75 sm:text-base">{subtitle}</p></div></section>;
+}

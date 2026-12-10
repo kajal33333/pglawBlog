@@ -1,0 +1,68 @@
+/**
+ * Generates the HTML content for the custom itinerary email.
+ *
+ * @param {Object} data - The itinerary data.
+ * @param {string} data.name - The customer's name.
+ * @param {string} data.countryCode - The customer's country code.
+ * @param {string} data.cityCode - The customer's city code.
+ * @param {string} data.phoneNumber - The customer's phone number.
+ * @param {string} data.itineraryName - The name of the itinerary.
+ * @returns {string} The HTML content as a string.
+ */
+const getCustomItineraryHtml = (data) => {
+  const { name, countryCode, cityCode, phoneNumber, itineraryName } = data;
+  return `
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Custom Itinerary</title>
+      <style>
+        body {
+          font-family: Arial, sans-serif;
+          margin: 20px;
+          padding: 20px;
+          background-color: #f4f4f4;
+        }
+        .container {
+          max-width: 600px;
+          background: white;
+          padding: 20px;
+          border-radius: 10px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+          color: #333;
+        }
+        p {
+          font-size: 16px;
+          margin: 10px 0;
+        }
+        .btn {
+          display: inline-block;
+          margin-top: 20px;
+          padding: 10px 15px;
+          background-color: #007bff;
+          color: white;
+          text-decoration: none;
+          border-radius: 5px;
+        }
+      </style>
+    </head>
+    <body>
+      <div class="container">
+        <h2>Custom Itinerary Created</h2>
+        <p><strong>Name:</strong> ${name}</p>
+        <p><strong>Country Code:</strong> ${countryCode}</p>
+        <p><strong>City Code:</strong> ${cityCode}</p>
+        <p><strong>Phone Number:</strong> ${phoneNumber}</p>
+        <p><strong>Itinerary Name:</strong> ${itineraryName}</p>
+        <a href="${process.env.ADMIN_PANEL_URL}" class="btn">Go to Admin Panel</a>
+      </div>
+    </body>
+    </html>
+  `;
+};
+
+module.exports = getCustomItineraryHtml;

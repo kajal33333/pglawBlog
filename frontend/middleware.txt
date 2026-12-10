@@ -1,0 +1,71 @@
+import { NextResponse } from "next/server";
+
+// Map each route to its required permission
+const routePermissionMap = {
+  "/users": "/users",
+  "/add-user": "/users",
+  "/edit-user": "/users",
+  "/view-user": "/users",
+  "/roles": "/roles",
+  "/add-role": "/roles",
+  "/edit-role": "/roles",
+  "/role-permission": "/roles",
+};
+
+export function middleware(request) {
+  console.log("Middleware running");
+
+  const { pathname } = request.nextUrl;
+  const token = request.cookies.get("token")?.value;
+  const permissions = request.cookies.get("permissions")?.value;
+
+  // Redirect authenticated users away from '/login'
+  if (token && pathname === "/login") {
+    return NextResponse.redirect(new URL("/", request.url));
+  }
+
+  // Determine if the current path is protected
+  const protectedRoutes = ["/", ...Object.keys(routePermissionMap)];
+  const isProtectedRoute = protectedRoutes.some(
+    (route) => pathname === route || pathname.startsWith(`${route}/`)
+  );
+
+  // Redirect unauthenticated users trying to access protected routes
+  if (!token && isProtectedRoute) {
+    return NextResponse.redirect(new URL("/login", request.url));
+  }
+
+  // Check if the user has the necessary permission for the route
+  for (const [route, requiredPermission] of Object.entries(routePermissionMap)) {
+    if (pathname === route || pathname.startsWith(`${route}/`)) {
+      if (token && !permissions?.includes(requiredPermission)) {
+        const response = NextResponse.redirect(new URL("/login", request.url));
+        // Clear cookies if permission check fails
+        response.cookies.set("token", "", { expires: new Date(0) });
+        response.cookies.set("user", "", { expires: new Date(0) });
+        response.cookies.set("permissions", "", { expires: new Date(0) });
+        return response;
+      }
+      break; // No need to check other routes if matched
+    }
+  }
+
+  // Continue to the requested resource
+  return NextResponse.next();
+}
+
+// Configure the matcher for the middleware
+export const config = {
+  matcher: [
+    "/",
+    "/login",
+    "/users/:path*",
+    "/add-user",
+    "/edit-user",
+    "/view-user",
+    "/roles/:path*",
+    "/add-role",
+    "/edit-role",
+    "/role-permission",
+  ],
+};

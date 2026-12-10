@@ -1,0 +1,403 @@
+Mode: APPLY
+Posts scanned: 7
+Backup rows: 7
+Local image files scanned: 1462
+Posts requiring updates: 7
+URL replacements planned: 98
+Unmatched URLs: 0
+
+PLANNED REPLACEMENTS:
+Post 8 (featuredImage)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/07/best-time-to-visit-in-satpura-park.webp
+=> /images/uploads/2026/07/best-time-to-visit-in-satpura-park.webp
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters-1024x595.jpg
+=> /images/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters-1024x595.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters-1024x595.jpg
+=> /images/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters-1024x595.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters-300x174.jpg
+=> /images/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters-300x174.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters-768x446.jpg
+=> /images/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters-768x446.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters-150x87.jpg
+=> /images/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters-150x87.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters.jpg
+=> /images/uploads/2026/04/Winter-The-Season-of-Long-Walks-and-Birding-by-the-Backwaters.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings-1024x595.jpg
+=> /images/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings-1024x595.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings-1024x595.jpg
+=> /images/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings-1024x595.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings-300x174.jpg
+=> /images/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings-300x174.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings-768x446.jpg
+=> /images/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings-768x446.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings-150x87.jpg
+=> /images/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings-150x87.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings.jpg
+=> /images/uploads/2026/04/The-Season-of-Raw-Wilderness-and-Big-Sightings.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/about-satpura-park-1024x595.jpg
+=> /images/uploads/2026/04/about-satpura-park-1024x595.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/about-satpura-park-1024x595.jpg
+=> /images/uploads/2026/04/about-satpura-park-1024x595.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/about-satpura-park-300x174.jpg
+=> /images/uploads/2026/04/about-satpura-park-300x174.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/about-satpura-park-768x446.jpg
+=> /images/uploads/2026/04/about-satpura-park-768x446.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/about-satpura-park-150x87.jpg
+=> /images/uploads/2026/04/about-satpura-park-150x87.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/about-satpura-park.jpg
+=> /images/uploads/2026/04/about-satpura-park.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/tree-house-in-satpura-1024x595.jpg
+=> /images/uploads/2026/04/tree-house-in-satpura-1024x595.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/tree-house-in-satpura-1024x595.jpg
+=> /images/uploads/2026/04/tree-house-in-satpura-1024x595.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/tree-house-in-satpura-300x174.jpg
+=> /images/uploads/2026/04/tree-house-in-satpura-300x174.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/tree-house-in-satpura-768x446.jpg
+=> /images/uploads/2026/04/tree-house-in-satpura-768x446.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/tree-house-in-satpura-150x87.jpg
+=> /images/uploads/2026/04/tree-house-in-satpura-150x87.jpg
+
+Post 8 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/04/tree-house-in-satpura.jpg
+=> /images/uploads/2026/04/tree-house-in-satpura.jpg
+
+Post 9 (featuredImage)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/07/Sanchi-stupas-scaled-1.webp
+=> /images/uploads/2026/07/Sanchi-stupas-scaled-1.webp
+
+Post 9 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/08/tribal-museum-1024x595.jpeg
+=> /images/uploads/2026/08/tribal-museum-1024x595.jpeg
+
+Post 9 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/08/Tribal-Museum-1-1024x595.jpeg
+=> /images/uploads/2026/08/Tribal-Museum-1-1024x595.jpeg
+
+Post 9 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/08/Sanchi-1-1024x595.jpeg
+=> /images/uploads/2026/08/Sanchi-1-1024x595.jpeg
+
+Post 10 (featuredImage)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/07/forsyth-trail-walking-safari-in-satpura-scaled-1.webp
+=> /images/uploads/2026/07/forsyth-trail-walking-safari-in-satpura-scaled-1.webp
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/10/forest-walking-trail-with-the-group-scaled.webp
+=> /images/uploads/2026/09/forest-walking-trail-with-the-group-scaled-1.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/forest-walking-trail-with-the-group-scaled-1-1024x595.jpeg
+=> /images/uploads/2026/09/forest-walking-trail-with-the-group-scaled-1-1024x595.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/10/sloth-bear-scat-and-tiger-claw-marks.jpg
+=> /images/uploads/2026/09/sloth-bear-scat-and-tiger-claw-marks.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/sloth-bear-scat-and-tiger-claw-marks-1024x595.jpeg
+=> /images/uploads/2026/09/sloth-bear-scat-and-tiger-claw-marks-1024x595.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/arjun-tree-in-satpura-1024x595.jpeg
+=> /images/uploads/2026/09/arjun-tree-in-satpura-1024x595.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/10/dining-set-up-at-camp-scaled.webp
+=> /images/uploads/2026/09/dining-set-up-at-camp-scaled-1.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/dining-set-up-at-camp-scaled-1-1024x595.jpeg
+=> /images/uploads/2026/09/dining-set-up-at-camp-scaled-1-1024x595.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/10/tents-with-night-sky-scaled.webp
+=> /images/uploads/2026/09/tents-with-night-sky-scaled-1.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/tents-with-night-sky-scaled-1-1024x595.jpeg
+=> /images/uploads/2026/09/tents-with-night-sky-scaled-1-1024x595.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/10/denwa-room-scaled.webp
+=> /images/uploads/2026/09/denwa-room-scaled-1.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/denwa-room-scaled-1-1024x595.jpeg
+=> /images/uploads/2026/09/denwa-room-scaled-1-1024x595.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/10/walking-through-the-jungle.jpg
+=> /images/uploads/2026/09/walking-through-the-jungle.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/walking-through-the-jungle-1024x595.jpeg
+=> /images/uploads/2026/09/walking-through-the-jungle-1024x595.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/10/satpura-binoculars-sight.jpg
+=> /images/uploads/2026/09/satpura-binoculars-sight.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/satpura-binoculars-sight-1024x595.jpeg
+=> /images/uploads/2026/09/satpura-binoculars-sight-1024x595.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/10/satpura-river-scaled.webp
+=> /images/uploads/2026/09/satpura-river-scaled-1.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/satpura-river-scaled-1-1024x595.jpeg
+=> /images/uploads/2026/09/satpura-river-scaled-1-1024x595.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/10/birding-with-binoculars-scaled.webp
+=> /images/uploads/2026/09/birding-with-binoculars-scaled-1.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/birding-with-binoculars-scaled-1-1024x595.jpeg
+=> /images/uploads/2026/09/birding-with-binoculars-scaled-1-1024x595.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/10/picnic-lunch-by-the-river.jpg
+=> /images/uploads/2026/09/picnic-lunch-by-the-river.jpeg
+
+Post 10 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/picnic-lunch-by-the-river-1024x595.jpeg
+=> /images/uploads/2026/09/picnic-lunch-by-the-river-1024x595.jpeg
+
+Post 11 (featuredImage)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/07/wildlife-wonders-of-satpura-national-park.webp
+=> /images/uploads/2026/07/wildlife-wonders-of-satpura-national-park.webp
+
+Post 11 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/leucistic-gaur-scaled-1-1024x595.webp
+=> /images/uploads/2026/09/leucistic-gaur-scaled-1-1024x595.webp
+
+Post 11 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/barasingha-in-satpura-national-park-swamp-deer-scaled-1-1024x595.webp
+=> /images/uploads/2026/09/barasingha-in-satpura-national-park-swamp-deer-scaled-1-1024x595.webp
+
+Post 11 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/indian-gaint-squirrel-scaled-1-1024x595.webp
+=> /images/uploads/2026/09/indian-gaint-squirrel-scaled-1-1024x595.webp
+
+Post 11 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/eurasian-otter-1024x595.webp
+=> /images/uploads/2026/09/eurasian-otter-1024x595.webp
+
+Post 11 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/bats-scaled-1-1024x595.webp
+=> /images/uploads/2026/09/bats-scaled-1-1024x595.webp
+
+Post 11 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/DSC01524-2-1-scaled-1-1024x595.webp
+=> /images/uploads/2026/09/DSC01524-2-1-scaled-1-1024x595.webp
+
+Post 12 (featuredImage)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/07/tiger-reserve.webp
+=> /images/uploads/2026/07/tiger-reserve.webp
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/flora-fauna-1024x595.jpeg
+=> /images/uploads/2026/09/flora-fauna-1024x595.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/02/denwa-map-satpura-national-park.webp
+=> /images/uploads/2026/09/denwa-map-satpura-national-park.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/denwa-map-satpura-national-park-1024x595.jpeg
+=> /images/uploads/2026/09/denwa-map-satpura-national-park-1024x595.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/02/Rock-painting-1.webp
+=> /images/uploads/2026/09/Rock-painting.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Rock-painting-1024x595.jpeg
+=> /images/uploads/2026/09/Rock-painting-1024x595.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/satpura-landscape-1024x595.jpeg
+=> /images/uploads/2026/09/satpura-landscape-1024x595.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/02/Indian-Gaint-Squirrel-scaled.webp
+=> /images/uploads/2026/09/Indian-Gaint-Squirrel-scaled-1.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Indian-Gaint-Squirrel-scaled-1-1024x595.jpeg
+=> /images/uploads/2026/09/Indian-Gaint-Squirrel-scaled-1-1024x595.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/02/Boat2-scaled.webp
+=> /images/uploads/2026/09/Boat2-scaled-1.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Boat2-scaled-1-1024x595.jpeg
+=> /images/uploads/2026/09/Boat2-scaled-1-1024x595.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/aerial-view-1024x595.jpeg
+=> /images/uploads/2026/09/aerial-view-1024x595.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2025/02/sloth-bear-scaled.webp
+=> /images/uploads/2026/09/sloth-bear-scaled-1.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/sloth-bear-scaled-1-1024x595.jpeg
+=> /images/uploads/2026/09/sloth-bear-scaled-1-1024x595.jpeg
+
+Post 12 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/river-trek-1024x595.jpeg
+=> /images/uploads/2026/09/river-trek-1024x595.jpeg
+
+Post 13 (featuredImage)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/07/best-time-to-visit-in-satpura-park.webp
+=> /images/uploads/2026/07/best-time-to-visit-in-satpura-park.webp
+
+Post 13 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Jeep-Safari-in-Satpura-1024x595.webp
+=> /images/uploads/2026/09/Jeep-Safari-in-Satpura-1024x595.webp
+
+Post 13 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Camping-Walking-on-Forsyth-trail-in-Satpura-1024x595.webp
+=> /images/uploads/2026/09/Camping-Walking-on-Forsyth-trail-in-Satpura-1024x595.webp
+
+Post 13 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/forest-adventure-1024x595.webp
+=> /images/uploads/2026/09/forest-adventure-1024x595.webp
+
+Post 13 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Full-day-safari-in-Churna-1024x595.webp
+=> /images/uploads/2026/09/Full-day-safari-in-Churna-1024x595.webp
+
+Post 13 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Night-Stay-at-Churna-Forest-Rest-House-1024x595.webp
+=> /images/uploads/2026/09/Night-Stay-at-Churna-Forest-Rest-House-1024x595.webp
+
+Post 13 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Canoe-Ride-in-Satpura-1024x595.webp
+=> /images/uploads/2026/09/Canoe-Ride-in-Satpura-1024x595.webp
+
+Post 13 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Bineca-Overnight-Camping-1024x595.webp
+=> /images/uploads/2026/09/Bineca-Overnight-Camping-1024x595.webp
+
+Post 13 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Boat-Cruise-1024x595.webp
+=> /images/uploads/2026/09/Boat-Cruise-1024x595.webp
+
+Post 13 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/Mahadeo-hills-of-the-Satpura-range-1024x595.webp
+=> /images/uploads/2026/09/Mahadeo-hills-of-the-Satpura-range-1024x595.webp
+
+Post 13 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/resorts-in-Madhai-1024x595.webp
+=> /images/uploads/2026/09/resorts-in-Madhai-1024x595.webp
+
+Post 14 (featuredImage)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/07/zones-in-satpura-national-park.webp
+=> /images/uploads/2026/07/zones-in-satpura-national-park.webp
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/07/sehra-zone-1.webp
+=> /images/uploads/2026/07/sehra-zone-1.webp
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/boat-safari-on-denwa-river-1024x595.jpeg
+=> /images/uploads/2026/09/boat-safari-on-denwa-river-1024x595.jpeg
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/deer-in-satpura-1024x595.jpeg
+=> /images/uploads/2026/09/deer-in-satpura-1024x595.jpeg
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/leopard-in-satpura-1024x595.jpeg
+=> /images/uploads/2026/09/leopard-in-satpura-1024x595.jpeg
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/indian-giant-squirrel-1024x595.jpeg
+=> /images/uploads/2026/09/indian-giant-squirrel-1024x595.jpeg
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2024/07/IMG_20231029_110928851-1-scaled.webp
+=> /images/uploads/2024/07/IMG_20231029_110928851-1-scaled.webp
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/parsapani-or-patahi-zone-1024x595.jpeg
+=> /images/uploads/2026/09/parsapani-or-patahi-zone-1024x595.jpeg
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/sloth-bears-1024x595.jpeg
+=> /images/uploads/2026/09/sloth-bears-1024x595.jpeg
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/water-reservoirs-in-jungles-1024x595.jpeg
+=> /images/uploads/2026/09/water-reservoirs-in-jungles-1024x595.jpeg
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/collar-wali-with-kill-1024x595.jpeg
+=> /images/uploads/2026/09/collar-wali-with-kill-1024x595.jpeg
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/migratory-birds-1024x595.jpeg
+=> /images/uploads/2026/09/migratory-birds-1024x595.jpeg
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2024/07/O2A3126_IG-1-1-scaled.webp
+=> /images/uploads/2026/09/O2A3126_IG-1-1-scaled-1.jpeg
+
+Post 14 (content)
+https://www.denwabackwaterescape.com/blog/wp-content/uploads/2026/09/O2A3126_IG-1-1-scaled-1-1024x595.jpeg
+=> /images/uploads/2026/09/O2A3126_IG-1-1-scaled-1-1024x595.jpeg
+
+
+UNMATCHED URLS:
