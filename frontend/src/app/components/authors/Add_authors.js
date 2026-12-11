@@ -5,6 +5,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import axiosInstance from "@/utils/axiosInstance";
 import dynamic from "next/dynamic";
+import { Fileurl } from "@/utils/constants";
 import { useRouter, useSearchParams } from "next/navigation";
 import { IoMdArrowRoundBack } from "react-icons/io";
 import { FaInstagram, FaFacebook, FaLinkedin } from "react-icons/fa";
@@ -44,6 +45,27 @@ const Add_author = ({ type: propType = "Add" }) => {
   /*
    * General input change
    */
+
+  const getImageUrl = (image) => {
+    if (!image || typeof image !== "string") return null;
+  
+    const imagePath = image.trim();
+  
+    if (!imagePath) return null;
+  
+    if (
+      imagePath.startsWith("http://") ||
+      imagePath.startsWith("https://") ||
+      imagePath.startsWith("blob:")
+    ) {
+      return imagePath;
+    }
+  
+    return `${Fileurl.replace(/\/+$/, "")}/${imagePath.replace(/^\/+/, "")}`;
+  };
+
+
+
   const handleInputChange = (e) => {
     const { name, value } = e.target;
 
@@ -232,7 +254,8 @@ const Add_author = ({ type: propType = "Add" }) => {
           status: author.status || "Active",
         });
 
-        setProfilePreview(author.profile_image || null);
+        // setProfilePreview(author.profile_image || null);
+        setProfilePreview(getImageUrl(author.profile_image));
       } catch (error) {
         console.error(
           "Fetch author error:",
@@ -614,102 +637,98 @@ const Add_author = ({ type: propType = "Add" }) => {
             <div className="space-y-6">
 
               {/* PROFILE IMAGE */}
-              <div className="border rounded-lg bg-white">
-                <div className="px-5 py-4 border-b bg-gray-50">
-                  <h3 className="text-base font-semibold text-[#12344d]">
-                    Profile Image
-                  </h3>
+             {/* PROFILE IMAGE */}
+<div className="border rounded-lg bg-white">
+  <div className="px-5 py-4 border-b bg-gray-50">
+    <h3 className="text-base font-semibold text-[#12344d]">
+      Profile Image
+    </h3>
 
-                  <p className="text-xs text-gray-500 mt-1">
-                    Recommended square image.
-                  </p>
-                </div>
+    <p className="text-xs text-gray-500 mt-1">
+      Recommended square image.
+    </p>
+  </div>
 
-                <div className="p-5">
-                  <div className="relative flex flex-col items-center justify-center border-2 border-dashed border-gray-300 rounded-lg p-5 min-h-[260px]">
+  <div className="p-5">
+    <div className="relative flex flex-col items-center justify-center border-2 border-dashed border-gray-300 rounded-lg p-5 min-h-[260px]">
 
-                    {profilePreview ? (
-                      <>
-                        <img
-                          src={profilePreview}
-                          alt="Author Preview"
-                          className="w-48 h-48 object-cover rounded-full border"
-                        />
+      {profilePreview ? (
+        <>
+          <img
+            src={profilePreview}
+            alt="Author Preview"
+            className="w-48 h-48 object-cover rounded-full border"
+            onError={() => {
+              console.error("Author image failed to load:", profilePreview);
+            }}
+          />
 
-                        {type !== "View" && (
-                          <button
-                            type="button"
-                            onClick={handleImageRemove}
-                            className="absolute top-2 right-2 bg-red-600 text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-red-700"
-                          >
-                            <FiX />
-                          </button>
-                        )}
+          {type !== "View" && (
+            <button
+              type="button"
+              onClick={handleImageRemove}
+              className="absolute top-2 right-2 bg-red-600 text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-red-700"
+            >
+              <FiX />
+            </button>
+          )}
 
-                        {type !== "View" && (
-                          <label
-                            htmlFor="profile_image"
-                            className="mt-4 cursor-pointer bg-[#12344d] text-white text-sm px-4 py-2 rounded hover:bg-[#225a81]"
-                          >
-                            Change Image
+          {type !== "View" && (
+            <label
+              htmlFor="profile_image"
+              className="mt-4 cursor-pointer bg-[#12344d] text-white text-sm px-4 py-2 rounded hover:bg-[#225a81]"
+            >
+              Change Image
 
-                            <input
-                              id="profile_image"
-                              type="file"
-                              name="profile_image"
-                              accept="image/jpeg,image/png,image/webp"
-                              onChange={handleImageChange}
-                              className="hidden"
-                            />
-                          </label>
-                        )}
-                      </>
-                    ) : (
-                      <>
-                        <div className="w-14 h-14 rounded-full bg-gray-100 flex items-center justify-center mb-3">
-                          <FiUpload className="text-xl text-gray-500" />
-                        </div>
+              <input
+                id="profile_image"
+                type="file"
+                name="profile_image"
+                accept="image/jpeg,image/png,image/webp"
+                onChange={handleImageChange}
+                className="hidden"
+              />
+            </label>
+          )}
+        </>
+      ) : (
+        <>
+          <div className="w-14 h-14 rounded-full bg-gray-100 flex items-center justify-center mb-3">
+            <FiUpload className="text-xl text-gray-500" />
+          </div>
 
-                        <p className="text-sm font-medium text-gray-700">
-                          Upload Profile Image
-                        </p>
+          <p className="text-sm font-medium text-gray-700">
+            No Profile Image Available
+          </p>
 
-                        <p className="text-xs text-gray-400 mt-1">
-                          JPG, PNG or WEBP
-                        </p>
+          {type !== "View" && (
+            <label
+              htmlFor="profile_image"
+              className="mt-4 cursor-pointer bg-[#12344d] text-white text-sm px-4 py-2 rounded hover:bg-[#225a81]"
+            >
+              Choose Image
 
-                        <p className="text-xs text-gray-400">
-                          Maximum size 5MB
-                        </p>
+              <input
+                id="profile_image"
+                type="file"
+                name="profile_image"
+                accept="image/jpeg,image/png,image/webp"
+                onChange={handleImageChange}
+                className="hidden"
+              />
+            </label>
+          )}
+        </>
+      )}
+    </div>
 
-                        {type !== "View" && (
-                          <label
-                            htmlFor="profile_image"
-                            className="mt-4 cursor-pointer bg-[#12344d] text-white text-sm px-4 py-2 rounded hover:bg-[#225a81]"
-                          >
-                            Choose Image
-
-                            <input
-                              id="profile_image"
-                              type="file"
-                              name="profile_image"
-                              accept="image/jpeg,image/png,image/webp"
-                              onChange={handleImageChange}
-                              className="hidden"
-                            />
-                          </label>
-                        )}
-                      </>
-                    )}
-                  </div>
-
-                  {errors.profileImage && (
-                    <p className="text-red-500 text-xs mt-2">
-                      {errors.profileImage}
-                    </p>
-                  )}
-                </div>
-              </div>
+    {errors.profileImage && (
+      <p className="text-red-500 text-xs mt-2">
+        {errors.profileImage}
+      </p>
+    )}
+  </div>
+</div>
             </div>
           </div>
 

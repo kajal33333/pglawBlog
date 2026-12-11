@@ -824,7 +824,7 @@ useEffect(() => {
             </div>
 
             <Link
-              href="/resources"
+              href="/blog"
               className="group inline-flex items-center gap-2 self-start text-xs font-bold uppercase tracking-[.15em] text-brand-primary transition-colors hover:text-brand-accent sm:self-auto"
             >
               All articles

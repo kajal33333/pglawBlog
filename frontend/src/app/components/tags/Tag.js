@@ -193,7 +193,7 @@ const Tags = () => {
         {/* Header */}
         <div className="flex justify-between items-center border-b pb-3 mb-4">
           <h2 className="text-xl text-[#12344d] font-bold">
-            WordPress Tags
+            Tags
           </h2>
         </div>
 

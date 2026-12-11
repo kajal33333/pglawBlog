@@ -10,7 +10,7 @@ const STORAGE_KEY = "pg_law_bci_accepted";
 
 export default function BciDisclaimerModal() {
   const [isOpen, setIsOpen] = useState(false);
-  const [accepted, setAccepted] = useState(false);
+  const [accepted, setAccepted] = useState(true);
 
   useEffect(() => {
     const hasAccepted = sessionStorage.getItem(STORAGE_KEY) === "true";
@@ -82,15 +82,15 @@ export default function BciDisclaimerModal() {
             </div>
 
             <div className="mt-8 border-t border-brand-accent-soft pt-6">
-              <label className="flex cursor-pointer items-start gap-3 text-sm font-medium text-neutral-800">
-                <input
-                  type="checkbox"
-                  checked={accepted}
-                  onChange={(e) => setAccepted(e.target.checked)}
-                  className="mt-0.5 h-4 w-4 accent-brand-primary"
-                />
-                <span>{siteContent.bciDisclaimer.checkboxLabel}</span>
-              </label>
+            <label className="flex cursor-pointer items-start gap-3 text-sm font-medium text-neutral-800">
+  <input
+    type="checkbox"
+    checked={accepted}
+    onChange={(e) => setAccepted(e.target.checked)}
+    className="mt-0.5 h-4 w-4 accent-brand-primary"
+  />
+  <span>{siteContent.bciDisclaimer.checkboxLabel}</span>
+</label>
 
               <button
                 type="button"

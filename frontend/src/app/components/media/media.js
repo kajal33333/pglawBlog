@@ -1,4 +1,7 @@
 
+
+
+
 "use client";
 
 import React, { useEffect, useMemo, useState } from "react";
@@ -15,6 +18,7 @@ import {
 } from "react-icons/fa";
 import TanstackTable from "../TanstackTable";
 import Pagination from "../Pagination";
+import DeleteConfirmationModal from "../DeleteConfirmationModal";
 import { toast } from "react-toastify";
 
 const Media = () => {
@@ -30,6 +34,10 @@ const Media = () => {
   const [showModal, setShowModal] = useState(false);
   const [saving, setSaving] = useState(false);
 
+  // Delete confirmation modal states
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [mediaToDelete, setMediaToDelete] = useState(null);
+
   const [formData, setFormData] = useState({
     title: "",
     altText: "",
@@ -37,21 +45,23 @@ const Media = () => {
   });
 
   // Image URL
-  // Image URL
-const getImageUrl = (item) => {
-  if (!item?.url) return "";
+  const getImageUrl = (item) => {
+    if (!item?.url) return "";
 
-  if (
-    item.url.startsWith("http://") ||
-    item.url.startsWith("https://")
-  ) {
-    return item.url;
-  }
+    if (
+      item.url.startsWith("http://") ||
+      item.url.startsWith("https://")
+    ) {
+      return item.url;
+    }
 
-  const backendUrl = Baseurl.replace(/\/api\/v1\/?$/, "").replace(/\/+$/, "");
+    const backendUrl = Baseurl.replace(/\/api\/v1\/?$/, "").replace(
+      /\/+$/,
+      ""
+    );
 
-  return `${backendUrl}${item.url.startsWith("/") ? "" : "/"}${item.url}`;
-};
+    return `${backendUrl}${item.url.startsWith("/") ? "" : "/"}${item.url}`;
+  };
 
   // Fetch Media
   const fetchMedia = async () => {
@@ -196,34 +206,42 @@ const getImageUrl = (item) => {
     }
   };
 
-  // Delete Media
-  const handleDelete = async (item) => {
-    const confirmed = window.confirm(
-      `Are you sure you want to delete "${
-        item.filename || item.name || "this image"
-      }"?`
-    );
+  // Open Delete Confirmation Modal
+  const handleDelete = (item) => {
+    setMediaToDelete(item);
+    setIsModalOpen(true);
+  };
 
-    if (!confirmed) return;
+  // Close Delete Confirmation Modal
+  const closeDeleteModal = () => {
+    setIsModalOpen(false);
+    setMediaToDelete(null);
+  };
 
-    if (!item.id) {
+  // Confirm Delete
+  const confirmDelete = async () => {
+    if (!mediaToDelete?.id) {
       toast.error("Media ID not found");
       return;
     }
 
     try {
-      await instance.delete(`/media/${item.id}`);
+      await instance.delete(`/media/${mediaToDelete.id}`);
 
       toast.success("Media deleted successfully");
 
       setMedia((previous) =>
-        previous.filter((mediaItem) => mediaItem.id !== item.id)
+        previous.filter(
+          (mediaItem) => mediaItem.id !== mediaToDelete.id
+        )
       );
 
-      if (selectedMedia?.id === item.id) {
+      if (selectedMedia?.id === mediaToDelete.id) {
         setShowModal(false);
         setSelectedMedia(null);
       }
+
+      closeDeleteModal();
     } catch (error) {
       console.error("Delete media error:", error);
 
@@ -237,6 +255,10 @@ const getImageUrl = (item) => {
   // Table Columns
   const columns = useMemo(
     () => [
+
+
+
+      
       {
         accessorKey: "preview",
         header: "Image",
@@ -360,6 +382,7 @@ const getImageUrl = (item) => {
   return (
     <div className="p-4 sm:ml-52">
       <div className="mt-14 rounded-lg border-2 p-4 shadow-xl">
+
         {/* Header */}
         <div className="mb-4 flex flex-row items-center justify-between gap-3 border-b pb-3">
           <div>
@@ -383,7 +406,10 @@ const getImageUrl = (item) => {
 
         {/* Total Media */}
         <div className="mb-4 rounded-md border bg-gray-50 p-3">
-          <p className="text-sm text-gray-500">Total media files</p>
+          <p className="text-sm text-gray-500">
+            Total media files
+          </p>
+
           <p className="mt-1 text-2xl font-bold text-[#12344d]">
             {media.length}
           </p>
@@ -441,9 +467,11 @@ const getImageUrl = (item) => {
         ) : (
           <div className="mt-4 overflow-x-auto">
             <TanstackTable
-              columns={columns}
-              data={paginatedMedia}
-            />
+  columns={columns.filter((column) => column.id !== "serialNumber")}
+  data={paginatedMedia}
+  currentPage={currentPage}
+  limit={limit}
+/>
 
             {/* Pagination */}
             <Pagination
@@ -618,6 +646,14 @@ const getImageUrl = (item) => {
           </div>
         </div>
       )}
+
+      {/* Custom Delete Confirmation Modal */}
+      <DeleteConfirmationModal
+        isOpen={isModalOpen}
+        onClose={closeDeleteModal}
+        onConfirm={confirmDelete}
+      />
+
     </div>
   );
 };

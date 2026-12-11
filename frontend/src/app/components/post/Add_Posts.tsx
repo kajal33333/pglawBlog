@@ -1,6 +1,4 @@
 
-
-
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
@@ -49,7 +47,11 @@ interface SeasonFormData {
   publishedAt: string;
 }
 
-const Add_Post = ({ type = "Add" }) => {
+interface AddPostProps {
+  type?: "Add" | "Edit";
+}
+
+const Add_Post = ({ type = "Add" }: AddPostProps) => {
   const instance = axiosInstance();
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -83,10 +85,7 @@ const Add_Post = ({ type = "Add" }) => {
   const [isUploadingContentImage, setIsUploadingContentImage] =
     useState(false);
 
-  // --------------------------------------------------
   // TIPTAP EDITOR
-  // --------------------------------------------------
-
   const editor = useEditor({
     extensions: [
       StarterKit.configure({
@@ -94,9 +93,7 @@ const Add_Post = ({ type = "Add" }) => {
           levels: [1, 2, 3],
         },
       }),
-
       Underline,
-
       LinkExtension.configure({
         openOnClick: false,
         autolink: true,
@@ -106,7 +103,6 @@ const Add_Post = ({ type = "Add" }) => {
           rel: "noopener noreferrer",
         },
       }),
-
       Image.configure({
         inline: false,
         allowBase64: false,
@@ -115,7 +111,6 @@ const Add_Post = ({ type = "Add" }) => {
         },
       }),
     ],
-
     content: "<p>Start writing your safari story...</p>",
     immediatelyRender: false,
     editorProps: {
@@ -125,10 +120,7 @@ const Add_Post = ({ type = "Add" }) => {
     },
   });
 
-  // --------------------------------------------------
   // IMAGE URL HELPER
-  // --------------------------------------------------
-
   const getImageUrl = (image: string) => {
     if (!image) return "";
 
@@ -137,6 +129,7 @@ const Add_Post = ({ type = "Add" }) => {
     }
 
     const cleanImage = image.replace(/^\/+/, "");
+
     const serverBase = Baseurl
       .replace(/\/api\/v1\/?$/, "")
       .replace(/\/+$/, "");
@@ -151,10 +144,7 @@ const Add_Post = ({ type = "Add" }) => {
     return `${serverBase}/uploads/${cleanImage}`;
   };
 
-  // --------------------------------------------------
   // FETCH CATEGORIES
-  // --------------------------------------------------
-
   useEffect(() => {
     const fetchCategories = async () => {
       try {
@@ -176,10 +166,7 @@ const Add_Post = ({ type = "Add" }) => {
     fetchCategories();
   }, []);
 
-  // --------------------------------------------------
   // FETCH AUTHORS
-  // --------------------------------------------------
-
   useEffect(() => {
     const fetchAuthors = async () => {
       try {
@@ -201,33 +188,29 @@ const Add_Post = ({ type = "Add" }) => {
     fetchAuthors();
   }, []);
 
-  // --------------------------------------------------
   // FORM INPUT CHANGE
-  // --------------------------------------------------
-
-  const handleInputChange = (e) => {
+  const handleInputChange = (
+    e: React.ChangeEvent<
+      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+    >
+  ) => {
     const { name, value } = e.target;
-  
+
     let updatedValue = value;
-  
-    // Auto-slug hata diya, ab title se slug nahi banega
-  
+
     if (name === "slug") {
       updatedValue = value
         .toLowerCase()
         .replace(/[^a-z0-9-]/g, "");
     }
-  
+
     setFormData((prev) => ({
       ...prev,
       [name]: updatedValue,
     }));
   };
 
-  // --------------------------------------------------
   // FEATURED IMAGE SELECTION
-  // --------------------------------------------------
-
   const handleImageChange = (
     e: React.ChangeEvent<HTMLInputElement>
   ) => {
@@ -258,10 +241,7 @@ const Add_Post = ({ type = "Add" }) => {
     });
   };
 
-  // --------------------------------------------------
   // REMOVE FEATURED IMAGE
-  // --------------------------------------------------
-
   const handleRemoveImage = () => {
     setSelectedImage(null);
 
@@ -279,10 +259,7 @@ const Add_Post = ({ type = "Add" }) => {
     }));
   };
 
-  // --------------------------------------------------
   // INSERT / EDIT LINK
-  // --------------------------------------------------
-
   const handleSetLink = () => {
     if (!editor) return;
 
@@ -329,7 +306,6 @@ const Add_Post = ({ type = "Add" }) => {
       toast.error(
         "Enter a valid internal path or HTTP/HTTPS URL."
       );
-
       return;
     }
 
@@ -341,16 +317,12 @@ const Add_Post = ({ type = "Add" }) => {
       .run();
   };
 
-  // --------------------------------------------------
   // ARTICLE IMAGE UPLOAD
-  // --------------------------------------------------
-
   const handleContentImageUpload = async (
     e: React.ChangeEvent<HTMLInputElement>
   ) => {
     const file = e.target.files?.[0];
 
-    // Allow selecting the same file again
     e.target.value = "";
 
     if (!file || !editor) return;
@@ -365,7 +337,6 @@ const Add_Post = ({ type = "Add" }) => {
       return;
     }
 
-    // Preserve cursor position before opening file picker
     const savedPosition = editor.state.selection.from;
 
     setIsUploadingContentImage(true);
@@ -392,10 +363,7 @@ const Add_Post = ({ type = "Add" }) => {
         result?.file?.url;
 
       if (!imagePath || typeof imagePath !== "string") {
-        console.error(
-          "Image upload response:",
-          response.data
-        );
+        console.error("Image upload response:", response.data);
 
         throw new Error(
           "Image URL was not found in the upload response."
@@ -404,7 +372,6 @@ const Add_Post = ({ type = "Add" }) => {
 
       const imageUrl = getImageUrl(imagePath);
 
-      // Insert uploaded image at saved cursor position
       editor
         .chain()
         .focus()
@@ -432,10 +399,7 @@ const Add_Post = ({ type = "Add" }) => {
     }
   };
 
-  // --------------------------------------------------
   // VALIDATION
-  // --------------------------------------------------
-
   const validate = () => {
     const newErrors: Partial<SeasonFormData> = {};
 
@@ -450,10 +414,7 @@ const Add_Post = ({ type = "Add" }) => {
     return newErrors;
   };
 
-  // --------------------------------------------------
   // FETCH EXISTING POST FOR EDIT
-  // --------------------------------------------------
-
   useEffect(() => {
     if (!id || !editor) return;
 
@@ -489,12 +450,9 @@ const Add_Post = ({ type = "Add" }) => {
           });
 
           if (data.featuredImage) {
-            setImagePreview(
-              getImageUrl(data.featuredImage)
-            );
+            setImagePreview(getImageUrl(data.featuredImage));
           }
 
-          // Load saved article HTML
           editor.commands.setContent(data.content || "");
         }
       } catch (error: any) {
@@ -516,10 +474,7 @@ const Add_Post = ({ type = "Add" }) => {
     };
   }, [id, editor]);
 
-  // --------------------------------------------------
   // SAVE / UPDATE POST
-  // --------------------------------------------------
-
   const handleSubmit = async (
     e: React.FormEvent<HTMLFormElement>
   ) => {
@@ -529,9 +484,7 @@ const Add_Post = ({ type = "Add" }) => {
 
     if (Object.keys(validationErrors).length > 0) {
       setErrors(validationErrors);
-
       toast.warning("Please fill all required fields.");
-
       return;
     }
 
@@ -549,15 +502,9 @@ const Add_Post = ({ type = "Add" }) => {
       postPayload.append("title", formData.title);
       postPayload.append("slug", formData.slug);
       postPayload.append("excerpt", formData.excerpt || "");
-
-      // Saves formatting, links, lists and image URLs as HTML
       postPayload.append("content", editor.getHTML());
-
       postPayload.append("status", formData.status);
-      postPayload.append(
-        "categoryId",
-        formData.categoryId || ""
-      );
+      postPayload.append("categoryId", formData.categoryId || "");
       postPayload.append("authorId", formData.authorId || "");
       postPayload.append("seoTitle", formData.seoTitle || "");
       postPayload.append(
@@ -585,10 +532,7 @@ const Add_Post = ({ type = "Add" }) => {
           postPayload
         );
       } else {
-        response = await instance.post(
-          "/posts",
-          postPayload
-        );
+        response = await instance.post("/posts", postPayload);
       }
 
       if (
@@ -615,19 +559,15 @@ const Add_Post = ({ type = "Add" }) => {
     }
   };
 
-  // --------------------------------------------------
-  // TOOLBAR BUTTON COMPONENT
-  // --------------------------------------------------
-
+  // TOOLBAR STYLES
   const toolbarButton =
     "inline-flex items-center justify-center gap-1.5 min-h-9 px-2.5 py-2 text-sm rounded-md border border-gray-200 transition-colors disabled:opacity-40 disabled:cursor-not-allowed";
 
-  const activeButton = "bg-blue-100 text-[#12344d] border-blue-300";
-  const inactiveButton = "bg-white text-gray-700 hover:bg-gray-200";
+  const activeButton =
+    "bg-blue-100 text-[#12344d] border-blue-300";
 
-  // --------------------------------------------------
-  // UI
-  // --------------------------------------------------
+  const inactiveButton =
+    "bg-white text-gray-700 hover:bg-gray-200";
 
   return (
     <div className="p-4 sm:ml-52">
@@ -823,7 +763,6 @@ const Add_Post = ({ type = "Add" }) => {
                 <div className="overflow-hidden border border-gray-300 rounded-lg">
                   {/* TOOLBAR */}
                   <div className="flex flex-wrap items-center gap-2 bg-gray-100 p-3 border-b border-gray-300">
-                    {/* Paragraph */}
                     <button
                       type="button"
                       title="Paragraph"
@@ -841,7 +780,6 @@ const Add_Post = ({ type = "Add" }) => {
                       <span>Paragraph</span>
                     </button>
 
-                    {/* H1 */}
                     <button
                       type="button"
                       title="Heading 1"
@@ -863,7 +801,6 @@ const Add_Post = ({ type = "Add" }) => {
                       H1
                     </button>
 
-                    {/* H2 */}
                     <button
                       type="button"
                       title="Heading 2"
@@ -885,7 +822,6 @@ const Add_Post = ({ type = "Add" }) => {
                       H2
                     </button>
 
-                    {/* H3 */}
                     <button
                       type="button"
                       title="Heading 3"
@@ -909,7 +845,6 @@ const Add_Post = ({ type = "Add" }) => {
 
                     <div className="w-px h-7 bg-gray-300 mx-1" />
 
-                    {/* BOLD */}
                     <button
                       type="button"
                       title="Bold"
@@ -926,7 +861,6 @@ const Add_Post = ({ type = "Add" }) => {
                       <Bold size={17} />
                     </button>
 
-                    {/* ITALIC */}
                     <button
                       type="button"
                       title="Italic"
@@ -943,7 +877,6 @@ const Add_Post = ({ type = "Add" }) => {
                       <Italic size={17} />
                     </button>
 
-                    {/* UNDERLINE */}
                     <button
                       type="button"
                       title="Underline"
@@ -962,7 +895,6 @@ const Add_Post = ({ type = "Add" }) => {
 
                     <div className="w-px h-7 bg-gray-300 mx-1" />
 
-                    {/* BULLET LIST */}
                     <button
                       type="button"
                       title="Bullet List"
@@ -979,7 +911,6 @@ const Add_Post = ({ type = "Add" }) => {
                       <List size={17} />
                     </button>
 
-                    {/* NUMBERED LIST */}
                     <button
                       type="button"
                       title="Numbered List"
@@ -996,7 +927,6 @@ const Add_Post = ({ type = "Add" }) => {
                       <ListOrdered size={17} />
                     </button>
 
-                    {/* BLOCKQUOTE */}
                     <button
                       type="button"
                       title="Blockquote"
@@ -1015,7 +945,6 @@ const Add_Post = ({ type = "Add" }) => {
 
                     <div className="w-px h-7 bg-gray-300 mx-1" />
 
-                    {/* LINK */}
                     <button
                       type="button"
                       title="Insert or edit link"
@@ -1031,7 +960,6 @@ const Add_Post = ({ type = "Add" }) => {
                       <span>Link</span>
                     </button>
 
-                    {/* UNLINK */}
                     <button
                       type="button"
                       title="Remove link"
@@ -1050,7 +978,6 @@ const Add_Post = ({ type = "Add" }) => {
                       <Unlink size={17} />
                     </button>
 
-                    {/* ARTICLE IMAGE */}
                     <button
                       type="button"
                       title="Insert image into article"
@@ -1069,7 +996,6 @@ const Add_Post = ({ type = "Add" }) => {
                       </span>
                     </button>
 
-                    {/* HIDDEN IMAGE INPUT */}
                     <input
                       ref={contentImageInputRef}
                       type="file"
@@ -1080,7 +1006,6 @@ const Add_Post = ({ type = "Add" }) => {
 
                     <div className="w-px h-7 bg-gray-300 mx-1" />
 
-                    {/* UNDO */}
                     <button
                       type="button"
                       title="Undo"
@@ -1094,7 +1019,6 @@ const Add_Post = ({ type = "Add" }) => {
                       <Undo2 size={17} />
                     </button>
 
-                    {/* REDO */}
                     <button
                       type="button"
                       title="Redo"

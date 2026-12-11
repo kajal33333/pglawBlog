@@ -1,26 +1,42 @@
+
+"use client";
+
 import React from "react";
 
 const DeleteConfirmationModal = ({ isOpen, onClose, onConfirm }) => {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 flex items-center justify-center bg-gray-800 bg-opacity-50 z-50">
-      <div className="bg-white rounded-lg shadow-lg p-6 w-96">
-        <h2 className="text-xl font-bold text-gray-800">Confirm Deletion</h2>
-        <p className="text-gray-600 mt-2">Are you sure you want to delete this item?</p>
-        <div className="flex justify-end mt-4 space-x-3">
+    <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-gray-900/50 backdrop-blur-sm p-4">
+
+      <div className="w-full max-w-md rounded-lg bg-white p-6 shadow-2xl">
+
+        <h2 className="text-xl font-bold text-gray-800">
+          Confirm Deletion
+        </h2>
+
+        <p className="mt-2 text-gray-600">
+          Are you sure you want to delete this item?
+        </p>
+
+        <div className="mt-5 flex justify-end gap-3">
+
           <button
+            type="button"
             onClick={onClose}
-            className="bg-gray-300 hover:bg-gray-400 text-gray-700 px-4 py-2 rounded transition duration-200"
+            className="rounded bg-gray-300 px-5 py-2 text-gray-800 transition hover:bg-gray-400"
           >
             Cancel
           </button>
+
           <button
+            type="button"
             onClick={onConfirm}
-            className="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition duration-200"
+            className="rounded bg-red-600 px-5 py-2 text-white transition hover:bg-red-700"
           >
             Delete
           </button>
+
         </div>
       </div>
     </div>

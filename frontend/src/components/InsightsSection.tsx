@@ -112,7 +112,7 @@ export default function InsightsSection() {
           </div>
 
           <Link
-            href="/resources"
+            href="/blog"
             className="inline-flex items-center gap-2 font-semibold text-[#a77b45] transition hover:gap-3"
           >
             View All Articles

@@ -101,6 +101,7 @@ const slugify = (text: string) =>
 
 /* ----------------------------- Build Content ----------------------------- */
 
+
 const buildContent = (
   html: string
 ): { html: string; toc: TocItem[] } => {
@@ -112,7 +113,7 @@ const buildContent = (
   const used = new Set<string>();
   const toc: TocItem[] = [];
 
-  doc.body.querySelectorAll("h2, h3").forEach((el, index) => {
+  doc.body.querySelectorAll("h2").forEach((el, index) => {
     const text = el.textContent?.trim() || "";
 
     if (!text) return;
@@ -129,7 +130,7 @@ const buildContent = (
     toc.push({
       id,
       text,
-      level: el.tagName === "H2" ? 2 : 3,
+      level: 2,
     });
   });
 
@@ -138,6 +139,7 @@ const buildContent = (
     toc,
   };
 };
+
 
 /* ----------------------------- Reading Time ----------------------------- */
 
@@ -652,31 +654,11 @@ export default function BlogDetailPage() {
 
               {/* About Author */}
 
-              <div className="mt-12 flex flex-col gap-5 border border-gray-200 bg-white p-7 sm:flex-row sm:items-start">
-                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-[#172337] text-white">
-                  <UserRound size={28} />
-                </div>
-
-                <div>
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#a77b42]">
-                    About the Author
-                  </p>
-
-                  <h3 className="mt-1 font-serif text-xl font-semibold text-[#172337]">
-                    {authorName}
-                  </h3>
-
-                  <p className="mt-2 text-sm leading-7 text-gray-500">
-                    Insights and legal updates shared by the team at PG Law
-                    Office, covering corporate, insolvency, dispute
-                    resolution and regulatory matters.
-                  </p>
-                </div>
-              </div>
+          
 
               {/* Previous / Next Articles */}
 
-              {(olderPost || newerPost) && (
+              {/* {(olderPost || newerPost) && (
                 <div className="mt-10 grid gap-4 sm:grid-cols-2">
                   {olderPost ? (
                     <Link
@@ -714,7 +696,7 @@ export default function BlogDetailPage() {
                     <div />
                   )}
                 </div>
-              )}
+              )} */}
 
               {/* Back to Blog */}
 

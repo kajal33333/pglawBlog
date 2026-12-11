@@ -42,6 +42,7 @@ export const siteContent = {
       'By clicking "Proceed to Website", you acknowledge that you have read and understood the above.',
     ],
     checkboxLabel: "I accept the above.",
+    
     proceedButtonLabel: "Proceed to Website",
   },
 
@@ -50,7 +51,7 @@ export const siteContent = {
     { label: "About", href: "/about" },
     { label: "Team", href: "/attorneys" },
     { label: "Services", href: "/services" },
-    { label: "Resources", href: "/resources" },
+    { label: "blog", href: "/blog" },
     { label: "Contact", href: "/contact" },
   ] as NavItem[],
 
