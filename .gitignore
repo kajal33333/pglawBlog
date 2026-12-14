@@ -1,6 +1,4 @@
 # Environment files
-.env
-.env.*
 !.env.example
 
 backend/.env
@@ -9,3 +7,4 @@ backend/.env.*
 
 # Dependencies
 node_modules/
+config.bat

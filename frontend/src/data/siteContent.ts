@@ -55,14 +55,23 @@ export const siteContent = {
     { label: "Contact", href: "/contact" },
   ] as NavItem[],
 
+  // hero: {
+  //   eyebrow: "PG Law Office",
+  //   headline: "Trusted Legal Expertise with a Legacy of Excellence",
+  //   subheadline: "Integrity. Precision. Outcomes that matter.",
+  //   primaryCta: { label: "Explore Our Practice", href: "/services" },
+  //   secondaryCta: { label: "Contact the Firm", href: "/contact" },
+  //    imageSrc: "/images/hero-original.jpg",
+  //   imageAlt: "ICONIC Tower and the Noida cityscape at dusk",
+  // },
+
+
   hero: {
     eyebrow: "PG Law Office",
     headline: "Trusted Legal Expertise with a Legacy of Excellence",
     subheadline: "Integrity. Precision. Outcomes that matter.",
     primaryCta: { label: "Explore Our Practice", href: "/services" },
     secondaryCta: { label: "Contact the Firm", href: "/contact" },
-    imageSrc: "/images/hero-original.jpg",
-    imageAlt: "ICONIC Tower and the Noida cityscape at dusk",
   },
 
   about: {
